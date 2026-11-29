@@ -150,7 +150,27 @@
 
   <!-- Articles Grid -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-24">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <!-- Filter & Active Count Bar -->
+    <div class="mb-8 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-gray-200">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold text-primary font-display">All Travel Guides &amp; Insights</h2>
+        <p id="pagination-status" class="text-xs text-gray-500 mt-0.5">Showing 1 - 8 of 23 comprehensive guides</p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold" id="category-filters">
+        <button onclick="filterCategory('All')" class="category-btn active px-3.5 py-1.5 rounded-full bg-primary text-white transition-all shadow-sm cursor-pointer" data-cat="All">All (23)</button>
+        <button onclick="filterCategory('Airport Transfer')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Airport Transfer">Airport</button>
+        <button onclick="filterCategory('Temple Guides')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Temple Guides">Temples</button>
+        <button onclick="filterCategory('Outstation')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Outstation">Outstation</button>
+        <button onclick="filterCategory('Puja & Rituals')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Puja & Rituals">Pujas</button>
+        <button onclick="filterCategory('Fleet Guide')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Fleet Guide">Fleet</button>
+      </div>
+    </div>
+
+    <!-- Articles Grid Container -->
+    <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
       <!-- Article Card: indore-airport-to-ujjain-taxi-booking-guide -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
@@ -406,167 +426,19 @@
           </a>
         </div>
       </article>
-
-      <!-- Article Card: shravan-month-mahakal-darshan-traffic-cab-booking -->
-      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
-        <div>
-          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_sawan_mahakal_darshan.jpg" alt="Sawan Mahakal Darshan Guide: Shravan Somwar Aarti Rules, Route Restrictions & Advance Cab Booking" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Festival Special
-            </span>
-          </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> February 10, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 7 min read</span>
-            </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="blog-detail.html?slug=shravan-month-mahakal-darshan-traffic-cab-booking">Sawan Mahakal Darshan Guide: Shravan Somwar Aarti Rules, Route Restrictions & Advance Cab Booking</a>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Everything you need to know about visiting Ujjain during holy Shravan month. Traffic restrictions, parking zones, Bhasma Aarti booking surges, and why pre-booking an AC cab is essential.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Festival Desk</span>
-          <a href="blog-detail.html?slug=shravan-month-mahakal-darshan-traffic-cab-booking" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
-            <span>Read Guide</span>
-            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
-          </a>
-        </div>
-      </article>
-
-      <!-- Article Card: nagchandreshwar-mandir-darshan-ujjain-travel-guide -->
-      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
-        <div>
-          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_nagchandreshwar_mandir.jpg" alt="Nagchandreshwar Mandir Ujjain Darshan: Nag Panchami Timings, VIP Protocol & Taxi Travel Tips" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Temple Special
-            </span>
-          </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> February 14, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 6 min read</span>
-            </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="blog-detail.html?slug=nagchandreshwar-mandir-darshan-ujjain-travel-guide">Nagchandreshwar Mandir Ujjain Darshan: Nag Panchami Timings, VIP Protocol & Taxi Travel Tips</a>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Complete visitor guide for Shri Nagchandreshwar Temple, open only 24 hours a year on Nag Panchami. Queue management, 3rd tier sanctum entry, VIP passes, and round-the-clock taxi assistance in Ujjain.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Editorial</span>
-          <a href="blog-detail.html?slug=nagchandreshwar-mandir-darshan-ujjain-travel-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
-            <span>Read Guide</span>
-            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
-          </a>
-        </div>
-      </article>
-
-      <!-- Article Card: mahakal-bhasma-aarti-guide -->
-      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
-        <div>
-          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_sawan_mahakal_darshan.jpg" alt="How to Attend Mahakal Bhasma Aarti in Ujjain: Complete 2026 Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Temple Guides
-            </span>
-          </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> October 15, 2025</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 5 min read</span>
-            </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="blog-detail.html?slug=mahakal-bhasma-aarti-guide">How to Attend Mahakal Bhasma Aarti in Ujjain: Complete 2026 Guide</a>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Planning to experience the sacred Bhasma Aarti at Shri Mahakaleshwar Jyotirlinga? Here is our comprehensive insider guide covering early booking, offline queue tokens, dress codes, entry gates, and punctual 3:00 AM taxi pickups.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Editorial</span>
-          <a href="blog-detail.html?slug=mahakal-bhasma-aarti-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
-            <span>Read Guide</span>
-            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
-          </a>
-        </div>
-      </article>
-
-      <!-- Article Card: ujjain-to-omkareshwar-road-trip -->
-      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
-        <div>
-          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_omkareshwar_road_trip.jpg" alt="Ujjain to Omkareshwar Road Trip by Taxi: Distance, Route & Travel Tips" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Pilgrimage Circuit
-            </span>
-          </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> November 2, 2025</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 5 min read</span>
-            </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="blog-detail.html?slug=ujjain-to-omkareshwar-road-trip">Ujjain to Omkareshwar Road Trip by Taxi: Distance, Route & Travel Tips</a>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Visiting both Madhya Pradesh Jyotirlingas? Discover the smoothest route via Indore Bypass (approx 140 km, 3.5 hours drive), river Narmada boat crossings, Mamleshwar temple timings, and best round-trip cab packages.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Travel Desk</span>
-          <a href="blog-detail.html?slug=ujjain-to-omkareshwar-road-trip" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
-            <span>Read Guide</span>
-            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
-          </a>
-        </div>
-      </article>
-
-      <!-- Article Card: top-10-tourist-places-ujjain -->
-      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
-        <div>
-          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_sightseeing_tour.jpg" alt="Top 10 Tourist Places to Visit in Ujjain in One Day" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Sightseeing
-            </span>
-          </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> November 18, 2025</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 5 min read</span>
-            </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="blog-detail.html?slug=top-10-tourist-places-ujjain">Top 10 Tourist Places to Visit in Ujjain in One Day</a>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Make every hour count on your spiritual holiday. We outline the perfect chronological itinerary starting from Shri Mahakaleshwar, Harsiddhi Shaktipeeth, Kal Bhairav, Ram Ghat, and ending with Mahakal Lok corridor.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Team</span>
-          <a href="blog-detail.html?slug=top-10-tourist-places-ujjain" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
-            <span>Read Guide</span>
-            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
-          </a>
-        </div>
-      </article>
     </div>
+
+    <!-- Pagination Controls -->
+    <div class="mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div id="pagination-info" class="text-xs font-medium text-gray-500">
+        Page <span id="current-page-num" class="font-bold text-primary">1</span> of <span id="total-pages-num" class="font-bold text-primary">3</span>
+      </div>
+
+      <nav aria-label="Blog Pagination" class="inline-flex items-center -space-x-px rounded-xl shadow-sm bg-white border border-gray-200 p-1" id="pagination-controls">
+        <!-- Rendered by JS -->
+      </nav>
+    </div>
+
   </main>
 
   <!-- Section: Footer -->
@@ -689,9 +561,196 @@
     </div>
   </div>
 
+    <script src="js/blog-data.js"></script>
   <script src="js/booking.js"></script>
   <script>
-    lucide.createIcons();
+    const ITEMS_PER_PAGE = 8;
+    let currentCategory = 'All';
+    let currentPage = 1;
+
+    // Parse URL parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    const pageParam = parseInt(urlParams.get('page'), 10);
+    if (!isNaN(pageParam) && pageParam > 0) {
+      currentPage = pageParam;
+    }
+    const catParam = urlParams.get('category');
+    if (catParam) {
+      currentCategory = catParam;
+    }
+
+    function getAllArticles() {
+      if (typeof BLOG_DATA === 'undefined') return [];
+      return Object.values(BLOG_DATA);
+    }
+
+    function getFilteredArticles() {
+      const all = getAllArticles();
+      if (currentCategory === 'All') return all;
+      return all.filter(item => {
+        const cat = (item.category || '').toLowerCase();
+        const target = currentCategory.toLowerCase();
+        if (target === 'outstation') return cat.includes('outstation') || cat.includes('road trip') || cat.includes('tour') || cat.includes('parikrama') || cat.includes('heritage');
+        if (target === 'temple guides') return cat.includes('temple') || cat.includes('sightseeing') || cat.includes('darshan');
+        if (target === 'puja & rituals') return cat.includes('puja') || cat.includes('ritual') || cat.includes('ghat');
+        if (target === 'fleet guide') return cat.includes('fleet') || cat.includes('group travel') || cat.includes('car');
+        return cat.includes(target);
+      });
+    }
+
+    function renderArticles(page = 1) {
+      currentPage = page;
+      const filtered = getFilteredArticles();
+      const totalItems = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+      
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+      const endIndex = Math.min(startIndex + ITEMS_PER_PAGE, totalItems);
+      const pageArticles = filtered.slice(startIndex, endIndex);
+
+      // Render cards
+      const grid = document.getElementById('articles-grid');
+      if (grid) {
+        if (pageArticles.length === 0) {
+          grid.innerHTML = '<div class="col-span-full py-16 text-center text-gray-500 text-sm">No articles found in this category.</div>';
+        } else {
+          grid.innerHTML = pageArticles.map(post => {
+            return `<article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
+              <div>
+                <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                  <img src="${post.image || 'images/mahakal_lok.jpg'}" alt="${post.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
+                    ${post.category}
+                  </span>
+                </div>
+                <div class="p-5 space-y-2.5">
+                  <div class="flex items-center justify-between text-[11px] text-gray-400">
+                    <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> ${post.date}</span>
+                    <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> ${post.readingTime}</span>
+                  </div>
+                  <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+                    <a href="blog-detail.html?slug=${post.slug}">${post.title}</a>
+                  </h3>
+                  <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+                    ${post.excerpt}
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+                <span class="font-medium text-gray-600 truncate mr-2">By ${post.author}</span>
+                <a href="blog-detail.html?slug=${post.slug}" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+                  <span>Read Guide</span>
+                  <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
+                </a>
+              </div>
+            </article>`;
+          }).join('');
+        }
+      }
+
+      // Update counters
+      const statusEl = document.getElementById('pagination-status');
+      if (statusEl) {
+        statusEl.textContent = totalItems === 0 ? 'No guides found' : `Showing ${startIndex + 1} - ${endIndex} of ${totalItems} comprehensive guides`;
+      }
+      const curEl = document.getElementById('current-page-num');
+      if (curEl) curEl.textContent = currentPage;
+      const totEl = document.getElementById('total-pages-num');
+      if (totEl) totEl.textContent = totalPages;
+
+      // Render pagination buttons
+      renderPaginationControls(totalPages);
+
+      // Re-create icons
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderPaginationControls(totalPages) {
+      const nav = document.getElementById('pagination-controls');
+      if (!nav) return;
+
+      if (totalPages <= 1) {
+        nav.innerHTML = '';
+        return;
+      }
+
+      let html = '';
+
+      // Prev button
+      const prevDisabled = currentPage === 1;
+      html += `<button onclick="goToPage(${currentPage - 1})" ${prevDisabled ? 'disabled' : ''} class="${prevDisabled ? 'opacity-40 cursor-not-allowed text-gray-300' : 'text-primary hover:bg-slate-100 cursor-pointer'} px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 transition-colors">
+        <i data-lucide="chevron-left" class="h-4 w-4"></i>
+        <span>Prev</span>
+      </button>`;
+
+      // Page numbers
+      for (let i = 1; i <= totalPages; i++) {
+        const isActive = i === currentPage;
+        html += `<button onclick="goToPage(${i})" class="${isActive ? 'bg-secondary text-white font-bold shadow-sm' : 'text-charcoal hover:bg-slate-100 font-semibold'} px-3.5 py-1.5 rounded-lg text-xs transition-colors cursor-pointer">${i}</button>`;
+      }
+
+      // Next button
+      const nextDisabled = currentPage === totalPages;
+      html += `<button onclick="goToPage(${currentPage + 1})" ${nextDisabled ? 'disabled' : ''} class="${nextDisabled ? 'opacity-40 cursor-not-allowed text-gray-300' : 'text-primary hover:bg-slate-100 cursor-pointer'} px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 transition-colors">
+        <span>Next</span>
+        <i data-lucide="chevron-right" class="h-4 w-4"></i>
+      </button>`;
+
+      nav.innerHTML = html;
+    }
+
+    function goToPage(page) {
+      const filtered = getFilteredArticles();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
+      if (page < 1 || page > totalPages) return;
+      
+      const newUrl = new URL(window.location);
+      newUrl.searchParams.set('page', page);
+      if (currentCategory !== 'All') {
+        newUrl.searchParams.set('category', currentCategory);
+      } else {
+        newUrl.searchParams.delete('category');
+      }
+      window.history.pushState({}, '', newUrl);
+
+      renderArticles(page);
+      
+      const mainEl = document.querySelector('main');
+      if (mainEl) {
+        mainEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function filterCategory(cat) {
+      currentCategory = cat;
+      currentPage = 1;
+
+      // Update active button state
+      document.querySelectorAll('.category-btn').forEach(btn => {
+        if (btn.getAttribute('data-cat') === cat) {
+          btn.classList.remove('bg-white', 'text-gray-600', 'border', 'border-gray-200');
+          btn.classList.add('bg-primary', 'text-white', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-primary', 'text-white', 'shadow-sm');
+          btn.classList.add('bg-white', 'text-gray-600', 'border', 'border-gray-200');
+        }
+      });
+
+      goToPage(1);
+    }
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderArticles(currentPage);
+    });
+    // In case DOM is already loaded
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      renderArticles(currentPage);
+    }
   </script>
 </body>
 </html>

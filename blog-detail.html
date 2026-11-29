@@ -206,6 +206,17 @@
         </div>
       </div>
 
+      <!-- Related Guides Section -->
+      <div class="pt-8 border-t border-gray-200 mt-10">
+        <h3 class="text-lg font-bold text-primary font-display mb-4 flex items-center">
+          <i data-lucide="book-open" class="h-4 w-4 mr-2 text-secondary"></i>
+          <span>Related Travel Guides &amp; Itineraries</span>
+        </h3>
+        <div id="related-blogs-container" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- Dynamically populated with 3 related articles -->
+        </div>
+      </div>
+
     </article>
 
   </main>
@@ -243,6 +254,20 @@
 
       document.getElementById('blog-content').innerHTML = article.content;
       document.getElementById('blog-cta-wa').href = `https://wa.me/918269743434?text=${encodeURIComponent('Hello Ananya Express, I am planning a trip after reading your blog post: "' + article.title + '".')}`;
+
+      // Populate Related Articles (3 distinct articles)
+      const relatedContainer = document.getElementById('related-blogs-container');
+      if (relatedContainer && typeof BLOG_DATA !== 'undefined') {
+        const otherArticles = Object.values(BLOG_DATA).filter(item => item.slug !== article.slug);
+        const related = otherArticles.slice(0, 3);
+        relatedContainer.innerHTML = related.map(item => `
+          <a href="blog-detail.html?slug=${item.slug}" class="block p-3.5 bg-slate-50 hover:bg-amber-50/50 rounded-xl border border-gray-150 hover:border-secondary transition-all group">
+            <span class="text-[10px] uppercase font-bold text-secondary block mb-1">${item.category}</span>
+            <h4 class="text-xs font-bold text-primary group-hover:text-secondary line-clamp-2 leading-snug">${item.title}</h4>
+            <span class="text-[10px] text-gray-400 mt-2 block">${item.readingTime}</span>
+          </a>
+        `).join('');
+      }
     }
 
     lucide.createIcons();
