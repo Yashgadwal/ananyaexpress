@@ -4,6 +4,7 @@
   "description": "Ananya Express - Taxi & Tour Booking Platform",
   "main": "server.js",
   "scripts": {
+    "build": "echo 'Static assets ready'",
     "start": "node server.js"
   }
 }
