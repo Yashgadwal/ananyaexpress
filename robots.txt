@@ -1,8 +1,8 @@
 # Robots.txt for Ananya Express Tours & Travels
-# Official Website: https://www.ananyaexpress.com/
+# Official Website: https://www.ananyaexpress.in/
 
 User-agent: *
 Allow: /
 
 # XML Sitemap Location
-Sitemap: https://www.ananyaexpress.com/sitemap.xml
+Sitemap: https://www.ananyaexpress.in/sitemap.xml
