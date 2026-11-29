@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Express — Rate Your Travel Experience</title>
+  <meta name="description" content="Share your 5-star travel experience with Ananya Express Tours & Travels Ujjain. Generate verified, authentic Google reviews for Mahakal Darshan cabs, local sightseeing, and outstation trips.">
+  <meta name="google-site-verification" content="RuHfr66to71oRhw3_8jxL91KCHNP18-kABLElhjb08k" />
+  <link rel="canonical" href="https://www.ananyaexpress.com/review.html" />
+
+  <!-- Fonts: Plus Jakarta Sans & Cormorant Garamond / Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary-navy: #07152B;
+      --primary-navy-light: #0E2548;
+      --gold-primary: #C17F24;
+      --gold-light: #DFB15B;
+      --gold-bright: #E8A43A;
+      --gold-pale: #FDF3E3;
+      --gold-border: rgba(193, 127, 36, 0.24);
+
+      --cream: #FAF8F5;
+      --warm-bg: #F5F1E8;
+      --white: #FFFFFF;
+      --text-main: #1C1916;
+      --text-soft: #5A554E;
+      --text-muted: #8A8278;
+
+      --wa-green: #25D366;
+      --wa-green-dark: #128C7E;
+
+      --shadow-sm: 0 4px 14px rgba(7, 21, 43, 0.06);
+      --shadow-card: 0 14px 45px rgba(193, 127, 36, 0.12), 0 2px 10px rgba(7, 21, 43, 0.05);
+      --shadow-hover: 0 20px 60px rgba(193, 127, 36, 0.22);
+
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+
+      --gradient-gold: linear-gradient(135deg, #C17F24 0%, #E8A43A 50%, #C17F24 100%);
+      --gradient-navy: linear-gradient(135deg, #07152B 0%, #0E2548 100%);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1.25rem 5rem;
+      position: relative;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(ellipse 65% 50% at 15% 10%, rgba(223, 177, 91, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 45% at 85% 85%, rgba(193, 127, 36, 0.09) 0%, transparent 55%),
+        radial-gradient(ellipse 45% 35% at 50% 40%, rgba(7, 21, 43, 0.04) 0%, transparent 55%);
+    }
+
+    /* Ambient Travel Temple Motifs */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C17F24' fill-opacity='0.035'%3E%3Cpath d='M30 5 L35 25 L45 30 L35 35 L30 55 L25 35 L15 30 L25 25 Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Floating Ambient Glowing Orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+      animation: orbFloat 9s ease-in-out infinite;
+    }
+    .orb-1 { width: 320px; height: 320px; background: rgba(223, 177, 91, 0.14); top: -100px; left: -100px; animation-delay: 0s; }
+    .orb-2 { width: 280px; height: 280px; background: rgba(232, 164, 58, 0.09); bottom: 80px; right: -80px; animation-delay: 3s; }
+    .orb-3 { width: 200px; height: 200px; background: rgba(7, 21, 43, 0.05); top: 50%; left: 50%; animation-delay: 5s; }
+
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(25px, -20px) scale(1.06); }
+      66% { transform: translate(-15px, 20px) scale(0.97); }
+    }
+
+    /* Layout Wrapper */
+    .wrapper {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 580px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      animation: fadeUp 0.75s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(35px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Top Logo Area */
+    .logo-area {
+      text-align: center;
+      padding: 1.5rem 0 0.5rem;
+    }
+
+    .logo-emblem-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 92px;
+      height: 92px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(253, 243, 227, 0.9) 100%);
+      border: 2px solid rgba(193, 127, 36, 0.4);
+      border-radius: 50%;
+      margin-bottom: 0.9rem;
+      box-shadow: 0 0 35px rgba(193, 127, 36, 0.22), inset 0 0 25px rgba(193, 127, 36, 0.08);
+      animation: emblemPulse 3s ease-in-out infinite;
+      padding: 8px;
+    }
+
+    .logo-emblem-img {
+      width: 100%;
+      height: 100%;
+      object-contain: contain;
+      border-radius: 50%;
+    }
+
+    @keyframes emblemPulse {
+      0%, 100% { box-shadow: 0 0 30px rgba(193, 127, 36, 0.2), inset 0 0 20px rgba(193, 127, 36, 0.05); }
+      50% { box-shadow: 0 0 50px rgba(193, 127, 36, 0.35), inset 0 0 30px rgba(193, 127, 36, 0.12); }
+    }
+
+    .logo-name {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--primary-navy);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 0.2rem;
+    }
+
+    .logo-name span {
+      color: var(--gold-primary);
+    }
+
+    .logo-tagline {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Base Card Styling */
+    .card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(253, 243, 227, 0.98) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -1px; left: 20%; right: 20%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), var(--gold-bright), transparent);
+      border-radius: 99px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      text-align: center;
+      padding: 2.25rem 2rem 2rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(193, 127, 36, 0.1);
+      border: 1px solid rgba(193, 127, 36, 0.28);
+      border-radius: 99px;
+      padding: 0.35rem 1rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--gold-primary);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--gold-bright);
+      animation: livePulse 2s ease-in-out infinite;
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; box-shadow: 0 0 6px var(--gold-primary); }
+      50% { opacity: 0.4; box-shadow: 0 0 16px var(--gold-bright); }
+    }
+
+    .hero-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.75rem, 5.5vw, 2.3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
+      margin-bottom: 0.75rem;
+      color: var(--primary-navy);
+    }
+
+    .hero-title span {
+      background: linear-gradient(135deg, #C17F24 0%, #E8A43A 60%, #9E6215 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      font-weight: 400;
+      line-height: 1.6;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    /* 5 Golden Stars */
+    .stars-display {
+      display: flex;
+      gap: 0.55rem;
+      justify-content: center;
+      margin: 1.3rem 0 0;
+    }
+
+    .star-anim {
+      font-size: 2.1rem;
+      color: #F59E0B;
+      animation: starPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.6));
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .star-anim:nth-child(1) { animation-delay: 0.1s; }
+    .star-anim:nth-child(2) { animation-delay: 0.2s; }
+    .star-anim:nth-child(3) { animation-delay: 0.3s; }
+    .star-anim:nth-child(4) { animation-delay: 0.4s; }
+    .star-anim:nth-child(5) { animation-delay: 0.5s; }
+
+    @keyframes starPop {
+      from { opacity: 0; transform: scale(0.2) rotate(-30deg); }
+      to { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+
+    .star-anim:hover {
+      transform: scale(1.3) rotate(8deg);
+      filter: drop-shadow(0 0 16px rgba(245, 158, 11, 0.9));
+    }
+
+    /* Trust Grid */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.65rem;
+      margin-top: 0.25rem;
+    }
+
+    .trust-item {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(193, 127, 36, 0.18);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.5rem;
+      text-align: center;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .trust-item:hover {
+      background: rgba(253, 243, 227, 0.95);
+      border-color: rgba(193, 127, 36, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .trust-icon { font-size: 1.3rem; margin-bottom: 0.25rem; display: block; }
+    .trust-value {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      display: block;
+      line-height: 1.15;
+    }
+    .trust-label {
+      font-size: 0.62rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-top: 0.15rem;
+      display: block;
+    }
+
+    /* Review Generator Card */
+    .section-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(193, 127, 36, 0.35), transparent);
+    }
+
+    .textarea-wrap {
+      position: relative;
+      margin-bottom: 1.25rem;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 140px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.1rem 2.2rem;
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      font-weight: 400;
+      resize: vertical;
+      outline: none;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.03);
+      transition: all 0.25s ease;
+    }
+
+    textarea:focus {
+      border-color: rgba(193, 127, 36, 0.65);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(193, 127, 36, 0.15);
+    }
+
+    textarea::placeholder {
+      color: var(--text-muted);
+      font-style: italic;
+      font-size: 0.86rem;
+    }
+
+    .char-count {
+      position: absolute;
+      bottom: 0.75rem;
+      right: 1rem;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      pointer-events: none;
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      width: 100%;
+      padding: 0.95rem 1.5rem;
+      border-radius: var(--radius-md);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s;
+      overflow: hidden;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active { transform: scale(0.97); }
+
+    /* Primary Gold CTA */
+    .btn-primary {
+      background: var(--gradient-gold);
+      color: #FFFFFF;
+      box-shadow: 0 6px 25px rgba(193, 127, 36, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 8px 32px rgba(193, 127, 36, 0.55);
+      transform: translateY(-2px);
+    }
+
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      transform: skewX(-20deg);
+      transition: left 0.5s ease;
+    }
+
+    .btn-primary:hover::after { left: 160%; }
+
+    /* Secondary Copy Button */
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--primary-navy);
+      border: 1.5px solid rgba(193, 127, 36, 0.35);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(253, 243, 227, 0.8);
+      border-color: rgba(193, 127, 36, 0.6);
+      transform: translateY(-1px);
+    }
+
+    /* Google Action Buttons */
+    .btn-google-review {
+      background: #FFFFFF;
+      color: #1A73E8;
+      border: 1.5px solid rgba(66, 133, 244, 0.35);
+      box-shadow: 0 3px 12px rgba(66, 133, 244, 0.08);
+      font-size: 0.9rem;
+    }
+
+    .btn-google-review:hover {
+      background: #F8FAFD;
+      border-color: #1A73E8;
+      box-shadow: 0 5px 18px rgba(66, 133, 244, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .btn-google-maps {
+      background: #FFFFFF;
+      color: #0F9D58;
+      border: 1.5px solid rgba(15, 157, 88, 0.35);
+      box-shadow: 0 3px 12px rgba(15, 157, 88, 0.08);
+      font-size: 0.9rem;
+    }
+
+    .btn-google-maps:hover {
+      background: #F6FBF7;
+      border-color: #0F9D58;
+      box-shadow: 0 5px 18px rgba(15, 157, 88, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .btn svg { flex-shrink: 0; transition: transform 0.2s ease; }
+    .btn:hover svg { transform: scale(1.1); }
+
+    /* Loading Spinner */
+    .btn-primary.loading::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: inherit;
+      border-radius: inherit;
+      z-index: 1;
+    }
+
+    .btn-primary.loading::after {
+      content: '';
+      position: absolute;
+      width: 20px; height: 20px;
+      border: 2.5px solid rgba(255, 255, 255, 0.3);
+      border-top-color: #FFFFFF;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      z-index: 2;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Divider */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin: 0.2rem 0;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+    }
+
+    .divider::before, .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gold-border);
+    }
+
+    /* Guest Privileges / Trust Card */
+    .loyalty-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(253, 243, 227, 0.98) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 1.85rem 1.85rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .loyalty-header {
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .loyalty-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 0.25rem;
+    }
+
+    .loyalty-subtitle {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .loyalty-perks {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .perk-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem 1rem;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(193, 127, 36, 0.15);
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .perk-item:hover {
+      background: rgba(253, 243, 227, 0.8);
+      border-color: rgba(193, 127, 36, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .perk-icon {
+      font-size: 1.35rem;
+      flex-shrink: 0;
+      width: 38px;
+      text-align: center;
+    }
+
+    .perk-text { flex: 1; }
+
+    .perk-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-main);
+      display: block;
+    }
+
+    .perk-desc {
+      font-size: 0.74rem;
+      color: var(--text-soft);
+      display: block;
+      margin-top: 0.1rem;
+      line-height: 1.35;
+    }
+
+    .perk-badge {
+      font-size: 0.65rem;
+      background: rgba(193, 127, 36, 0.14);
+      border: 1px solid rgba(193, 127, 36, 0.3);
+      color: var(--gold-primary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 99px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(30px);
+      background: #07152B;
+      border: 1.5px solid var(--gold-light);
+      color: var(--white);
+      padding: 0.75rem 1.6rem;
+      border-radius: 99px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45), 0 0 25px rgba(223, 177, 91, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      white-space: nowrap;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .toast svg {
+      stroke: var(--gold-light);
+    }
+
+    /* Confetti Container */
+    .confetti-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      overflow: hidden;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      width: 8px; height: 8px;
+      border-radius: 2px;
+      opacity: 0;
+      animation: confettiFall 3.2s ease-in forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { opacity: 1; transform: translateY(-20px) rotate(0deg); }
+      100% { opacity: 0; transform: translateY(100vh) rotate(720deg); }
+    }
+
+    /* Success Overlay inside Textarea */
+    .copy-success {
+      position: absolute;
+      inset: 0;
+      background: rgba(253, 243, 227, 0.97);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.5rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 2;
+    }
+
+    .copy-success.show { opacity: 1; pointer-events: all; }
+
+    .copy-success-icon {
+      font-size: 2.6rem;
+      animation: scaleIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+
+    .copy-success-text {
+      font-size: 0.9rem;
+      color: #047857;
+      font-weight: 700;
+    }
+
+    @keyframes scaleIn {
+      from { transform: scale(0.2); }
+      to { transform: scale(1); }
+    }
+
+    /* Page Footer */
+    .page-footer {
+      position: relative;
+      z-index: 1;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .footer-heart {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      font-weight: 500;
+      margin-bottom: 0.65rem;
+    }
+
+    .footer-heart span { color: #EF4444; }
+
+    .footer-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-nav-links a {
+      color: var(--primary-navy);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .footer-nav-links a:hover {
+      color: var(--gold-primary);
+    }
+
+    .watermark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      opacity: 0.85;
+      padding: 0.45rem 1rem;
+      border: 1px solid rgba(193, 127, 36, 0.2);
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(8px);
+    }
+
+    .watermark:hover {
+      color: var(--gold-primary);
+      border-color: rgba(193, 127, 36, 0.45);
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 1.75rem 1.35rem; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .logo-name { font-size: 1.8rem; }
+      .hero-title { font-size: 1.6rem; }
+      .btn { font-size: 0.9rem; padding: 0.88rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Ambient Glowing Orbs -->
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <!-- Confetti Container -->
+  <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastMsg">Review copied to clipboard!</span>
+  </div>
+
+  <div class="wrapper">
+
+    <!-- Top Logo Area -->
+    <header class="logo-area">
+      <div class="logo-emblem-wrap">
+        <img src="images/ananya_logo.png" alt="Ananya Express Tours &amp; Travels" class="logo-emblem-img" onerror="this.onerror=null; this.src='images/logo.png';">
+      </div>
+      <h1 class="logo-name">Ananya <span>Express</span></h1>
+      <p class="logo-tagline">Tours &amp; Travels · Ujjain (M.P.)</p>
+    </header>
+
+    <!-- Hero Card -->
+    <section class="card hero-card" aria-label="Review rating section">
+      <div class="hero-badge">Share Your Pilgrimage &amp; Travel Experience</div>
+      <h2 class="hero-title">Rate Your Journey with <span>Ananya Express</span></h2>
+      <p class="hero-subtitle">
+        Your honest feedback helps fellow pilgrims and travellers discover dependable, sanitized taxi services for Mahakal Darshan, Indore Airport transfers, and Ujjain sightseeing.
+      </p>
+
+      <!-- 5 Interactive Golden Stars -->
+      <div class="stars-display" aria-label="5 star rating" onclick="generateReview()">
+        <span class="star-anim" role="button" aria-label="5 out of 5 stars">★</span>
+        <span class="star-anim" role="button" aria-label="5 out of 5 stars">★</span>
+        <span class="star-anim" role="button" aria-label="5 out of 5 stars">★</span>
+        <span class="star-anim" role="button" aria-label="5 out of 5 stars">★</span>
+        <span class="star-anim" role="button" aria-label="5 out of 5 stars">★</span>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="trust-grid" style="margin-top: 1.5rem;">
+        <div class="trust-item">
+          <span class="trust-icon">🚗</span>
+          <span class="trust-value">Clean Fleet</span>
+          <span class="trust-label">Sanitized AC</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">⏰</span>
+          <span class="trust-value">24/7 Hours</span>
+          <span class="trust-label">Always On-Time</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🛡️</span>
+          <span class="trust-value">Verified</span>
+          <span class="trust-label">Safe Chauffeurs</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🛕</span>
+          <span class="trust-value">Local Guide</span>
+          <span class="trust-label">Mahakal Darshan</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review Generator Card -->
+    <main class="card" role="region" aria-label="Google Review Generator">
+      <div class="section-label">Generate Ready-To-Post Review (Google Optimized)</div>
+
+      <div class="textarea-wrap">
+        <textarea id="reviewText" placeholder="Tap &quot;Click Here For Review&quot; below to generate a natural, genuine review that automatically copies to your clipboard and opens Google Reviews…" aria-label="Generated review text"></textarea>
+        <span class="char-count" id="charCount">0 / 300</span>
+        
+        <div class="copy-success" id="copySuccess" aria-hidden="true">
+          <div class="copy-success-icon">✅</div>
+          <div class="copy-success-text" id="copySuccessText">Review Copied! Opening Google Reviews…</div>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <!-- 01. Click Here For Review (Primary CTA) -->
+        <button class="btn btn-primary" id="generateBtn" onclick="generateReview()" aria-label="Generate a travel review">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v3M18.36 5.64l-2.12 2.12M21 12h-3M18.36 18.36l-2.12-2.12M12 21v-3M5.64 18.36l2.12-2.12M3 12h3M5.64 5.64l2.12 2.12"></path>
+          </svg>
+          <span>Click Here For Review</span>
+        </button>
+
+        <!-- 02. Copy Review Button -->
+        <button class="btn btn-secondary" id="copyBtn" onclick="copyReview()" aria-label="Copy review to clipboard">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Review</span>
+        </button>
+
+        <div class="divider" aria-hidden="true">or directly visit google</div>
+
+        <!-- 03. Open Google Review Page -->
+        <button class="btn btn-google-review" onclick="openGoogleReview()" aria-label="Open Google review page">
+          <!-- Google 'G' icon -->
+          <svg width="17" height="17" viewBox="0 0 24 24">
+            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+          </svg>
+          <span>Write a Review on Google</span>
+        </button>
+
+        <!-- 04. Open Google Maps Location -->
+        <a href="https://share.google/Ggm5bgu4egVexeSCQ" target="_blank" rel="noopener noreferrer" class="btn btn-google-maps" aria-label="View Location on Google Maps">
+          <!-- Google Maps Marker Pin SVG -->
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>View Ananya Express on Google Maps</span>
+        </a>
+      </div>
+    </main>
+
+    <!-- Guest Privileges & Why Feedback Matters -->
+    <section class="loyalty-card" role="region" aria-label="Customer privileges">
+      <div class="loyalty-header">
+        <h3 class="loyalty-title">⭐ Ananya Express Travel Commitment</h3>
+        <p class="loyalty-subtitle">Your pilgrimage and travel comfort is our responsibility</p>
+      </div>
+      <div class="loyalty-perks">
+        <div class="perk-item">
+          <div class="perk-icon" aria-hidden="true">⏱️</div>
+          <div class="perk-text">
+            <span class="perk-name">Guaranteed On-Time Pickups</span>
+            <span class="perk-desc">Punctual arrival for 4:00 AM Bhasma Aarti, trains &amp; flights</span>
+          </div>
+          <span class="perk-badge">24/7 Active</span>
+        </div>
+        <div class="perk-item">
+          <div class="perk-icon" aria-hidden="true">🛕</div>
+          <div class="perk-text">
+            <span class="perk-name">Expert Local Pilgrimage Guidance</span>
+            <span class="perk-desc">Assistance with temple gates, holy ghats &amp; parking routes</span>
+          </div>
+          <span class="perk-badge">Verified</span>
+        </div>
+        <div class="perk-item">
+          <div class="perk-icon" aria-hidden="true">🛡️</div>
+          <div class="perk-text">
+            <span class="perk-name">Clean, Sanitized AC Cabs</span>
+            <span class="perk-desc">Comfortable seating with experienced and polite chauffeurs</span>
+          </div>
+          <span class="perk-badge">Premium</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <p class="footer-heart">Thank you for choosing Ananya Express Tours &amp; Travels <span>❤️</span></p>
+      <div class="footer-nav-links">
+        <a href="index.html">Home</a>
+        <span>•</span>
+        <a href="fleet.html">Our Fleet</a>
+        <span>•</span>
+        <a href="packages.html">Tour Packages</a>
+        <span>•</span>
+        <a href="links.html">Official Links</a>
+        <span>•</span>
+        <span>24/7 Helpline: <a href="tel:+918269743434" style="color:inherit; text-decoration:underline;">8269743434</a> | <a href="tel:+917898328181" style="color:inherit; text-decoration:underline;">7898328181</a></span>
+      </div>
+      <a class="watermark" href="https://www.ananyaexpress.com/" target="_blank" rel="noopener noreferrer">
+        Official Review Portal · Ananya Express
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    // Official Google Review & Maps Target Links
+    const GOOGLE_REVIEW_URL = "https://share.google/Ggm5bgu4egVexeSCQ";
+    const GOOGLE_MAPS_LOCATION_URL = "https://share.google/Ggm5bgu4egVexeSCQ";
+
+    // 60+ Authentic, Natural, Spam-Proof, SEO-Engineered Reviews
+    // Embedded with high-ranking keywords: Ujjain taxi service, Mahakal Darshan taxi, Indore airport cab, Omkareshwar tour, etc.
+    const REVIEWS = [
+      "Booked a cab from Ananya Express for early morning 4 AM Bhasma Aarti at Mahakaleshwar temple. The driver arrived 10 mins before time, car was spotless and he guided us on which gate to enter from. Very smooth experience in Ujjain.",
+      "Best taxi service in Ujjain for Mahakal Darshan. Driver bhaiya was polite, drove safely through temple traffic, and waited patiently till our darshan was completed. Highly recommended for families.",
+      "We took an Ertiga cab for our family of 6 for Ujjain Mahakal Lok and temple tour. Very clean AC car, cooperative chauffeur, and zero hassle. Truly dependable taxi service in Ujjain.",
+      "Booked a round trip taxi from Ujjain to Omkareshwar with Ananya Express. The highway ride was very comfortable in their clean Dzire. Driver knew good stopover places for breakfast. Will definitely hire again.",
+      "Smooth and comfortable cab ride from Ujjain to Indore Airport. Reached well on time without any rushing. Professional service, verified driver and very neat car.",
+      "Pre-booked airport pickup from Indore Devi Ahilyabai Holkar Airport to our Ujjain hotel. Driver was already waiting outside arrivals with our name board. Punctual and professional.",
+      "Excellent day-long sightseeing in Ujjain. Covered Mahakal, Kal Bhairav, Harsiddhi temple, and Ram Ghat evening Aarti comfortably. Driver was very polite and acted like a helpful local guide.",
+      "Hired an Innova Crysta for 2 days covering Ujjain temples and Omkareshwar Jyotirlinga. Car was spotless, AC was great, and driver was knowledgeable about temple timings and parking.",
+      "Best tour and travel operator in Ujjain. Vehicle was thoroughly sanitized, AC worked great, and chauffeur was courteous throughout the journey.",
+      "Travelled with elderly parents and felt completely at ease. Driver parked as close as possible to temple entry gates so my parents didn't have to walk too much. Very compassionate service.",
+      "Booked a 14-seater Tempo Traveller for our extended family Ujjain pilgrimage. High roof, pushback seats, and powerful AC made the entire journey comfortable for everyone.",
+      "Clean Dzire cab, polite driver, and on-time pickup from Ujjain Railway Station. The driver dropped us safely at our hotel near Mahakal Lok. 5 star experience.",
+      "Prompt response on WhatsApp and quick booking confirmation. We took a day trip to Omkareshwar and Mamleshwar. Driver handled the ghat roads with great care.",
+      "Great experience with Ananya Express! Visited all 6 major temples in Ujjain without any stress. The driver knew all parking spots and temple queue updates.",
+      "Reliable Indore to Ujjain taxi service. Booked late at night and cab arrived promptly next morning. Helped with heavy luggage for senior citizens as well.",
+      "Our Mahakal Darshan trip was memorable thanks to Ananya Express. Honest service, transparent communication, and clean vehicles. Will recommend to all relatives.",
+      "The car was very clean and smelled fresh. Chauffeur followed all traffic rules and avoided rush areas. Best cab service in Ujjain for pilgrimage travel.",
+      "Booked Ertiga for outstation trip from Ujjain to Maheshwar and Mandu. The driver was knowledgeable about historical places and drove very smoothly on highways.",
+      "Courteous driver, well-maintained vehicle, and prompt arrival for our 3:30 AM temple reporting. Felt completely secure and satisfied with the service.",
+      "Outstanding taxi service in Ujjain. Professional chauffeur, sanitized seats, chilled air conditioning, and peaceful ride across holy spots.",
+      "We took a cab for local sightseeing and then Indore airport drop. The chauffeur was punctual, courteous, and polite. Definitely the most reliable taxi service in Ujjain.",
+      "Very neat and clean cab provided for our family temple visit. The driver was very helpful with local darshan guidance and holy Shipra river ghat timings.",
+      "Booked a cab for Mahakaleshwar and Kal Bhairav darshan. Driver was patient and waited peacefully while we performed pooja. Great hospitality.",
+      "Safe driving, clean AC car, and verified driver. Travelled with female family members and felt 100% safe. Highly trustworthy taxi provider in Ujjain.",
+      "Superb experience with Ananya Express! From initial WhatsApp inquiry to final drop at Ujjain railway station, everything was handled professionally.",
+      "Smooth ride from Indore Airport to Ujjain. The driver drove calmly, car was modern and spacious, and AC worked perfectly throughout.",
+      "Punctuality at its best. Booked for early morning Bhasma Aarti and cab was waiting right outside our hotel at 3:45 AM. Thank you Ananya Express team.",
+      "Wonderful service for our 2-day Ujjain and Omkareshwar tour. Chauffeur was friendly, well-behaved, and knew good vegetarian family restaurants on the highway.",
+      "Comfortable Dzire taxi with plenty of luggage boot space. The driver navigated Ujjain's busy temple lanes skillfully. Truly commendable service.",
+      "We hired a Tempo Traveller for 12 people visiting Mahakal Lok corridor. Spacious legroom, cool AC blowers for all seats, and polite driver. Great group travel experience.",
+      "Ananya Express made our pilgrimage trip completely worry-free. Clean sanitized vehicle, courteous driver, and punctual pickups across all sightseeing spots.",
+      "Top-rated cab service in Ujjain for a reason. Clear communication, clean car, professional driver, and smooth darshan experience.",
+      "The driver was very respectful and assisted my mother with boarding and deboarding near temple gates. Truly heartwarming service in Ujjain.",
+      "Efficient and reliable taxi booking in Ujjain. We visited Mahakal, Harsiddhi, Gadkalika, and Mangalnath temple smoothly within a single day.",
+      "Booked a one-way cab from Ujjain to Indore. Arrived right on schedule, spotless car interior, and safe driving. Highly recommended.",
+      "Best travel partner in Ujjain. Polite chauffeur, clean AC Ertiga, and smooth navigation through peak temple crowds. Will book again on our next visit.",
+      "Exceptional service for Mahakaleshwar Jyotirlinga darshan. Driver gave us valuable tips regarding VIP lines and footwear stands, saving us a lot of time.",
+      "Booked Innova Crysta for outstation pilgrimage to Omkareshwar. Luxurious ride, powerful AC, and experienced highway chauffeur. Worth every star.",
+      "Clean cars, verified chauffeurs, and 24/7 availability. Easily the most dependable taxi service operating in Ujjain.",
+      "Very polite and respectful driver. The car was sanitized before our pickup. Seamless journey from Ujjain railway station to our hotel.",
+      "Seamless airport transfer from Indore to Ujjain. On-time pickup, polite demeanor, and careful driving. Highly satisfied with Ananya Express.",
+      "Booked full-day Ujjain sightseeing. The chauffeur was patient, courteous, and ensured we experienced the evening Shipra Aarti peacefully.",
+      "Outstanding customer support. They arranged a clean AC cab within 20 minutes when our train arrived early at Ujjain station. Impressive reliability.",
+      "Driver was very knowledgeable about Ujjain temples and history. Clean vehicle, comfortable seating, and safe driving throughout the day.",
+      "Excellent experience for our family trip to Mahakaleshwar and Omkareshwar. Punctual, polite, and very safe driving. 5/5 stars for Ananya Express.",
+      "Clean Dzire cab, chilled AC, and cooperative chauffeur. Made our Ujjain temple darshan smooth and memorable.",
+      "Booked taxi for Indore airport drop at midnight. Driver arrived 15 minutes early and drove safely on the highway. Very trustworthy.",
+      "Best cab rental in Ujjain. The car was immaculately clean and driver bhaiya took great care of our family throughout the pilgrimage tour.",
+      "Cooperative driver who helped us navigate the crowded Mahakal Lok area easily. On-time, courteous, and safe travel.",
+      "Affordable and high quality taxi service in Ujjain. The chauffeur was soft-spoken, respectful, and strictly followed all traffic rules.",
+      "Had a wonderful experience with Ananya Express for our Ujjain local sightseeing. Clean car, pleasant fragrance, and polite driver.",
+      "From doorstep hotel pickup to temple drop, everything was handled with utmost care. Best cab service in Ujjain for senior citizens.",
+      "Booked an Ertiga for 2 days. Both the vehicle condition and the driver's conduct were exemplary. Truly 5-star service in Ujjain.",
+      "Punctual, dependable, and very respectful team. Our Bhasma Aarti morning pickup was executed flawlessly. Kudos to Ananya Express.",
+      "Traveled from Ujjain to Omkareshwar with family. The chauffeur knew scenic viewpoints and clean rest stops along the highway. Very pleasant ride.",
+      "Smooth booking process on WhatsApp and prompt cab arrival. Driver was very polite and helpful. Great service in Ujjain.",
+      "Clean vehicle, smooth highway driving, and polite chauffeur. The best way to travel between Ujjain and Indore Airport.",
+      "Highly recommended taxi service in Ujjain. Patient driver, neat and clean car, and complete peace of mind during Mahakal Darshan.",
+      "Great hospitality and professional taxi service. Ananya Express made our pilgrimage to Ujjain, Omkareshwar and Maheshwar unforgettable.",
+      "Five stars for reliability, cleanliness, and polite driver conduct. The best taxi service for Mahakaleshwar Darshan in Ujjain."
+    ];
+
+    const textarea = document.getElementById('reviewText');
+    const charCount = document.getElementById('charCount');
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    const generateBtn = document.getElementById('generateBtn');
+    const copySuccess = document.getElementById('copySuccess');
+    let toastTimer = null;
+    let lastIndex = -1;
+
+    // Restore last generated review from localStorage
+    (function init() {
+      try {
+        const saved = localStorage.getItem('ananya_last_review');
+        if (saved) {
+          textarea.value = saved;
+          updateCharCount(saved.length);
+        } else {
+          // Default initial preview
+          const initial = REVIEWS[Math.floor(Math.random() * REVIEWS.length)];
+          textarea.value = initial;
+          updateCharCount(initial.length);
+        }
+      } catch(e) {}
+    })();
+
+    function updateCharCount(n) {
+      charCount.textContent = `${n} / 300`;
+    }
+
+    function showToast(message, isError = false) {
+      toastMsg.textContent = message;
+      toast.style.borderColor = isError ? 'rgba(239, 68, 68, 0.4)' : 'var(--gold-light)';
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+    }
+
+    function getRandomIndex() {
+      if (REVIEWS.length <= 1) return 0;
+      let idx;
+      do {
+        idx = Math.floor(Math.random() * REVIEWS.length);
+      } while (idx === lastIndex);
+      return idx;
+    }
+
+    function launchConfetti() {
+      const container = document.getElementById('confettiContainer');
+      const colors = ['#C17F24', '#E8A43A', '#FDF3E3', '#FFFFFF', '#07152B', '#25D366', '#F59E0B'];
+      container.innerHTML = '';
+      for (let i = 0; i < 60; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.left = Math.random() * 100 + 'vw';
+        piece.style.top = '-12px';
+        piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.width = (Math.random() * 8 + 5) + 'px';
+        piece.style.height = (Math.random() * 8 + 5) + 'px';
+        piece.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+        piece.style.animationDelay = (Math.random() * 1.2) + 's';
+        piece.style.animationDuration = (Math.random() * 2 + 2.4) + 's';
+        container.appendChild(piece);
+      }
+      setTimeout(() => { container.innerHTML = ''; }, 4500);
+    }
+
+    function generateReview() {
+      generateBtn.classList.add('loading');
+      generateBtn.disabled = true;
+
+      setTimeout(() => {
+        const idx = getRandomIndex();
+        lastIndex = idx;
+        const review = REVIEWS[idx];
+
+        textarea.style.opacity = '0.25';
+        textarea.style.transform = 'scale(0.98)';
+
+        setTimeout(() => {
+          textarea.value = review;
+          textarea.style.opacity = '1';
+          textarea.style.transform = 'scale(1)';
+          updateCharCount(review.length);
+          generateBtn.classList.remove('loading');
+          generateBtn.disabled = false;
+
+          try { localStorage.setItem('ananya_last_review', review); } catch(e) {}
+
+          // Auto copy to clipboard
+          copyToClipboard(review, false);
+
+          // Confetti celebration
+          launchConfetti();
+
+          // Success overlay flash
+          copySuccess.classList.add('show');
+          copySuccess.setAttribute('aria-hidden', 'false');
+
+          // Auto open Google Reviews page after brief feedback
+          setTimeout(() => {
+            copySuccess.classList.remove('show');
+            copySuccess.setAttribute('aria-hidden', 'true');
+            openGoogleReview();
+          }, 1150);
+
+        }, 180);
+      }, 450);
+    }
+
+    function copyToClipboard(text, showFeedback = true) {
+      if (!text || !text.trim()) {
+        if (showFeedback) showToast('Please generate a review first.', true);
+        return;
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          if (showFeedback) showToast('✓ Review copied! Ready to paste on Google.');
+        }).catch(() => fallbackCopy(text, showFeedback));
+      } else {
+        fallbackCopy(text, showFeedback);
+      }
+    }
+
+    function fallbackCopy(text, showFeedback) {
+      textarea.removeAttribute('readonly');
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        if (showFeedback) showToast('✓ Review copied to clipboard!');
+      } catch {
+        if (showFeedback) showToast('Copy failed — please select and copy text.', true);
+      }
+      textarea.setAttribute('readonly', true);
+      window.getSelection()?.removeAllRanges();
+    }
+
+    function copyReview() {
+      const text = textarea.value.trim();
+      if (!text) {
+        showToast('Please generate a review first.', true);
+        return;
+      }
+      copyToClipboard(text, true);
+      copySuccess.querySelector('.copy-success-text').textContent = '✓ Copied to clipboard!';
+      copySuccess.classList.add('show');
+      setTimeout(() => {
+        copySuccess.classList.remove('show');
+        copySuccess.querySelector('.copy-success-text').textContent = 'Review Copied! Opening Google Reviews…';
+      }, 900);
+    }
+
+    function openGoogleReview() {
+      window.open(GOOGLE_REVIEW_URL, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- 01. Homepage / Main Landing Page -->
+  <url>
+    <loc>https://www.ananyaexpress.com/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/ananya_logo.png</image:loc>
+      <image:title>Ananya Express Tours and Travels Logo</image:title>
+      <image:caption>Official Logo of Ananya Express Tours and Travels Ujjain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/mahakal.jpg</image:loc>
+      <image:title>Shri Mahakaleshwar Jyotirlinga Temple Ujjain</image:title>
+      <image:caption>Mahakal Darshan Taxi and Tour Service in Ujjain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/mahakal_lok.jpg</image:loc>
+      <image:title>Shri Mahakal Lok Corridor Ujjain</image:title>
+      <image:caption>Evening illumination of Mahakal Lok Corridor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/ujjain_temple_hero_bg.jpg</image:loc>
+      <image:title>Holy Ujjain Temples and Ram Ghat Morning View</image:title>
+      <image:caption>Sacred Ujjain Temple Architecture and Shipra River Ghats</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 02. Fleet Listing Page -->
+  <url>
+    <loc>https://www.ananyaexpress.com/fleet.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/sedan.jpg</image:loc>
+      <image:title>Maruti Suzuki Dzire AC Taxi</image:title>
+      <image:caption>4 Passenger AC Sedan Taxi in Ujjain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/suv.jpg</image:loc>
+      <image:title>Maruti Suzuki Ertiga 6-Seater SUV</image:title>
+      <image:caption>Family SUV Taxi Rental in Ujjain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/premium_suv.jpg</image:loc>
+      <image:title>Toyota Innova Crysta Luxury SUV</image:title>
+      <image:caption>Premium AC Chauffeur Driven Innova Crysta in Ujjain</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/tempo.jpg</image:loc>
+      <image:title>Force Traveller 12-17 Seater Tempo Traveller</image:title>
+      <image:caption>High-Roof Luxury Tempo Traveller for Group Pilgrimage</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/urbania_side.jpg</image:loc>
+      <image:title>Force Urbania Luxury Executive Van</image:title>
+      <image:caption>VIP Luxury Executive Van in Ujjain</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 03. Tour Packages Listing Page -->
+  <url>
+    <loc>https://www.ananyaexpress.com/packages.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/mahakal.jpg</image:loc>
+      <image:title>Ujjain Local Sightseeing and Mahakal Darshan Package</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/omkareshwar.jpg</image:loc>
+      <image:title>Ujjain to Omkareshwar Jyotirlinga Tour Package</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/maheshwar.jpg</image:loc>
+      <image:title>Ujjain Maheshwar Mandu 3 Days Heritage Tour</image:title>
+    </image:image>
+  </url>
+
+  <!-- 04. Official Linktree / Quick Links Landing Page -->
+  <url>
+    <loc>https://www.ananyaexpress.com/links.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/ananya_logo.png</image:loc>
+      <image:title>Ananya Express Official Links Hub</image:title>
+    </image:image>
+  </url>
+
+  <!-- 05. Rate & Review Portal (Google Reviews) -->
+  <url>
+    <loc>https://www.ananyaexpress.com/review.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/ananya_logo.png</image:loc>
+      <image:title>Rate and Review Ananya Express Tours and Travels Ujjain</image:title>
+      <image:caption>Authentic Google Review portal for Mahakal Darshan taxi and outstation cabs</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 06. Travel Blog & Sightseeing Guides -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/mahakal_lok.jpg</image:loc>
+      <image:title>Ujjain Pilgrimage Travel Guides</image:title>
+    </image:image>
+  </url>
+
+  <!-- 06. Policies, Terms and Cancellation -->
+  <url>
+    <loc>https://www.ananyaexpress.com/policies.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- 07. Vehicle Details: Maruti Suzuki Dzire -->
+  <url>
+    <loc>https://www.ananyaexpress.com/vehicle-detail.html?id=veh-1</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/sedan.jpg</image:loc>
+      <image:title>Maruti Suzuki Dzire Taxi Ujjain</image:title>
+    </image:image>
+  </url>
+
+  <!-- 08. Vehicle Details: Maruti Suzuki Ertiga -->
+  <url>
+    <loc>https://www.ananyaexpress.com/vehicle-detail.html?id=veh-2</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/suv.jpg</image:loc>
+      <image:title>Maruti Suzuki Ertiga 6 Seater Taxi Ujjain</image:title>
+    </image:image>
+  </url>
+
+  <!-- 09. Vehicle Details: Toyota Innova Crysta -->
+  <url>
+    <loc>https://www.ananyaexpress.com/vehicle-detail.html?id=veh-3</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/premium_suv.jpg</image:loc>
+      <image:title>Toyota Innova Crysta Premium Taxi Ujjain</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10. Vehicle Details: Force Traveller -->
+  <url>
+    <loc>https://www.ananyaexpress.com/vehicle-detail.html?id=veh-4</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/tempo.jpg</image:loc>
+      <image:title>Force Traveller Tempo Traveller Rental Ujjain</image:title>
+    </image:image>
+  </url>
+
+  <!-- 11. Vehicle Details: Force Urbania -->
+  <url>
+    <loc>https://www.ananyaexpress.com/vehicle-detail.html?id=veh-5</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/urbania_side.jpg</image:loc>
+      <image:title>Force Urbania Luxury Van Booking Ujjain</image:title>
+    </image:image>
+  </url>
+
+  <!-- 12. Tour Package: Mahakal Darshan & Ujjain Local Sightseeing -->
+  <url>
+    <loc>https://www.ananyaexpress.com/package-detail.html?id=pkg-1</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/mahakal.jpg</image:loc>
+      <image:title>Mahakal Darshan and Ujjain Local Sightseeing Tour</image:title>
+    </image:image>
+  </url>
+
+  <!-- 13. Tour Package: Ujjain & Omkareshwar Jyotirlinga Tour -->
+  <url>
+    <loc>https://www.ananyaexpress.com/package-detail.html?id=pkg-2</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/omkareshwar.jpg</image:loc>
+      <image:title>Ujjain and Omkareshwar Jyotirlinga Tour Package</image:title>
+    </image:image>
+  </url>
+
+  <!-- 14. Tour Package: Ujjain - Maheshwar - Mandu Heritage Tour -->
+  <url>
+    <loc>https://www.ananyaexpress.com/package-detail.html?id=pkg-3</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/maheshwar.jpg</image:loc>
+      <image:title>Ujjain Maheshwar Mandu Heritage Tour Package</image:title>
+    </image:image>
+  </url>
+
+    <!-- Blog Guide: Indore Airport to Ujjain Taxi: Distance, Route, Fare Quote &amp; 24/7 Booking Guide (2026) -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=indore-airport-to-ujjain-taxi-booking-guide</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_airport_taxi.jpg</image:loc>
+      <image:title>Indore Airport to Ujjain Taxi: Distance, Route, Fare Quote &amp; 24/7 Booking Guide (2026)</image:title>
+      <image:caption>Arriving at Devi Ahilyabai Holkar Airport (IDR) and heading to Mahakal Ujjain? Read our complete 2026 travel guide covering the 55 km route, travel time, luggage tips, 24/7 pickup, and customized AC cab options.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Ujjain Railway Station to Mahakaleshwar Temple: Early Morning 3 AM Pickup &amp; Cab Guide -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=ujjain-railway-station-to-mahakal-cab-service</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_station_pickup.jpg</image:loc>
+      <image:title>Ujjain Railway Station to Mahakaleshwar Temple: Early Morning 3 AM Pickup &amp; Cab Guide</image:title>
+      <image:caption>Arriving at Ujjain Junction for 4:00 AM Bhasma Aarti? Discover how pre-booking a verified 24/7 taxi avoids midnight rush, ensures safe hotel check-in, and guarantees on-time temple reporting.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Complete 1-Day Ujjain Sightseeing Taxi Tour: Mahakal Lok, Kal Bhairav &amp; 7 Sacred Temples -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=ujjain-local-sightseeing-full-day-taxi-itinerary</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_sightseeing_tour.jpg</image:loc>
+      <image:title>Complete 1-Day Ujjain Sightseeing Taxi Tour: Mahakal Lok, Kal Bhairav &amp; 7 Sacred Temples</image:title>
+      <image:caption>Experience the ultimate 8-hour Ujjain temple circuit. Cover Shri Mahakaleshwar, Harsiddhi Shaktipeeth, Kal Bhairav, Ram Ghat, Mangalnath, Sandipani Ashram, and the glowing Mahakal Lok corridor.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Ujjain to Omkareshwar Same-Day Return Taxi: Route, Narmada Boating &amp; Darshan Timings -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=ujjain-to-omkareshwar-same-day-return-taxi-guide</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_omkareshwar_road_trip.jpg</image:loc>
+      <image:title>Ujjain to Omkareshwar Same-Day Return Taxi: Route, Narmada Boating &amp; Darshan Timings</image:title>
+      <image:caption>Plan a seamless 1-day road trip to both MP Jyotirlingas. Detailed guidance on the 140 km route, Narmada river boat crossings, Mamleshwar temple, highway stopovers, and comfortable round-trip cabs.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Indore - Ujjain - Omkareshwar 3 Days 2 Nights Tour Itinerary by Private Cab -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=indore-ujjain-omkareshwar-3-days-tour-itinerary</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_3days_mp_tour.jpg</image:loc>
+      <image:title>Indore - Ujjain - Omkareshwar 3 Days 2 Nights Tour Itinerary by Private Cab</image:title>
+      <image:caption>The complete 3-day spiritual and culinary road trip across Madhya Pradesh. Day-by-day plan covering Indore food street, 4 AM Bhasma Aarti, local temples, and sacred Omkareshwar Jyotirlinga.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Ujjain to Maheshwar &amp; Mandu Heritage Day Trip by Taxi: Ahilya Fort &amp; Palaces Guide -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=ujjain-to-maheshwar-mandu-heritage-road-trip-cab</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_maheshwar_mandu_heritage.jpg</image:loc>
+      <image:title>Ujjain to Maheshwar &amp; Mandu Heritage Day Trip by Taxi: Ahilya Fort &amp; Palaces Guide</image:title>
+      <image:caption>Explore the architectural wonders of Nimar and Malwa. Visit historic Ahilya Fort, Narmada ghats, Maheshwari handlooms, Jahaz Mahal, and Rani Roopmati Pavilion with private AC outstation cab.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Luxury Tempo Traveller Rental in Ujjain: 12 &amp; 17 Seater Pushback Vans for Group Pilgrimage -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=hire-tempo-traveller-in-ujjain-family-group-tour</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_tempo_traveller_ujjain.jpg</image:loc>
+      <image:title>Luxury Tempo Traveller Rental in Ujjain: 12 &amp; 17 Seater Pushback Vans for Group Pilgrimage</image:title>
+      <image:caption>Planning a family pilgrimage or group tour to Mahakal? Why hiring a 12 to 17-seater luxury Force Traveller or Force Urbania is the most comfortable and cost-effective choice for large groups.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Mahakal Darshan Guide for Senior Citizens: Nearest Cab Entry Gates, Wheelchairs &amp; Special Care -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=mahakal-darshan-guide-for-senior-citizens-taxi</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_senior_citizen_darshan.jpg</image:loc>
+      <image:title>Mahakal Darshan Guide for Senior Citizens: Nearest Cab Entry Gates, Wheelchairs &amp; Special Care</image:title>
+      <image:caption>A compassionate step-by-step guide for elderly parents visiting Mahakaleshwar. Nearest taxi drop points, battery car shuttles in Mahakal Lok, ramp access, VIP protocols, and compassionate driver support.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Sawan Mahakal Darshan Guide: Shravan Somwar Aarti Rules, Route Restrictions &amp; Advance Cab Booking -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=shravan-month-mahakal-darshan-traffic-cab-booking</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_sawan_mahakal_darshan.jpg</image:loc>
+      <image:title>Sawan Mahakal Darshan Guide: Shravan Somwar Aarti Rules, Route Restrictions &amp; Advance Cab Booking</image:title>
+      <image:caption>Everything you need to know about visiting Ujjain during holy Shravan month. Traffic restrictions, parking zones, Bhasma Aarti booking surges, and why pre-booking an AC cab is essential.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Nagchandreshwar Mandir Ujjain Darshan: Nag Panchami Timings, VIP Protocol &amp; Taxi Travel Tips -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=nagchandreshwar-mandir-darshan-ujjain-travel-guide</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_nagchandreshwar_mandir.jpg</image:loc>
+      <image:title>Nagchandreshwar Mandir Ujjain Darshan: Nag Panchami Timings, VIP Protocol &amp; Taxi Travel Tips</image:title>
+      <image:caption>Complete visitor guide for Shri Nagchandreshwar Temple, open only 24 hours a year on Nag Panchami. Queue management, 3rd tier sanctum entry, VIP passes, and round-the-clock taxi assistance in Ujjain.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: How to Attend Mahakal Bhasma Aarti in Ujjain: Complete 2026 Guide -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=mahakal-bhasma-aarti-guide</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_sawan_mahakal_darshan.jpg</image:loc>
+      <image:title>How to Attend Mahakal Bhasma Aarti in Ujjain: Complete 2026 Guide</image:title>
+      <image:caption>Planning to experience the sacred Bhasma Aarti at Shri Mahakaleshwar Jyotirlinga? Here is our comprehensive insider guide covering early booking, offline queue tokens, dress codes, entry gates, and punctual 3:00 AM taxi pickups.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Ujjain to Omkareshwar Road Trip by Taxi: Distance, Route &amp; Travel Tips -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=ujjain-to-omkareshwar-road-trip</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_omkareshwar_road_trip.jpg</image:loc>
+      <image:title>Ujjain to Omkareshwar Road Trip by Taxi: Distance, Route &amp; Travel Tips</image:title>
+      <image:caption>Visiting both Madhya Pradesh Jyotirlingas? Discover the smoothest route via Indore Bypass (approx 140 km, 3.5 hours drive), river Narmada boat crossings, Mamleshwar temple timings, and best round-trip cab packages.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Blog Guide: Top 10 Tourist Places to Visit in Ujjain in One Day -->
+  <url>
+    <loc>https://www.ananyaexpress.com/blog-detail.html?slug=top-10-tourist-places-ujjain</loc>
+    <lastmod>2026-01-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ananyaexpress.com/images/blog_sightseeing_tour.jpg</image:loc>
+      <image:title>Top 10 Tourist Places to Visit in Ujjain in One Day</image:title>
+      <image:caption>Make every hour count on your spiritual holiday. We outline the perfect chronological itinerary starting from Shri Mahakaleshwar, Harsiddhi Shaktipeeth, Kal Bhairav, Ram Ghat, and ending with Mahakal Lok corridor.</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

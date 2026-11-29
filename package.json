@@ -1,0 +1,9 @@
+{
+  "name": "ananya-express",
+  "version": "1.0.0",
+  "description": "Ananya Express - Taxi & Tour Booking Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

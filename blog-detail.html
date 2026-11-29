@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Article - Ananya Express</title>
+  <meta name="google-site-verification" content="RuHfr66to71oRhw3_8jxL91KCHNP18-kABLElhjb08k" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary-dark': '#07162C',
+            'primary': '#0F294A',
+            'primary-light': '#1E3E62',
+            'secondary': '#E65C00',
+            'secondary-light': '#FF7A1A',
+            'accent': '#FFB300',
+            'accent-light': '#FFCA28',
+            'whatsapp': '#25D366',
+            'whatsapp-dark': '#128C7E',
+            'cream': '#FAF8F5',
+            'charcoal': '#1F2937',
+            'light-bg': '#F4F6F9',
+          },
+          fontFamily: {
+            display: ['Poppins', 'sans-serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-charcoal font-sans">
+
+  <!-- Announcement Bar -->
+  <div class="bg-primary text-white text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 sm:gap-4">
+      <div class="flex items-center space-x-2 font-medium">
+        <span class="inline-block w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+        <span>24/7 Taxi Booking Available in Ujjain</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1 sm:gap-x-4 text-center sm:text-right">
+        <div class="inline-flex items-center space-x-1.5 font-bold text-accent">
+          <i data-lucide="phone" class="h-3 w-3 mr-0.5 text-accent shrink-0"></i>
+          <a href="tel:+918269743434" class="hover:underline transition-colors" title="Call 8269743434">8269743434</a>
+          <span class="text-white/40 font-normal px-0.5">|</span>
+          <a href="tel:+917898328181" class="hover:underline transition-colors" title="Call 7898328181">7898328181</a>
+        </div>
+        <span class="hidden sm:inline text-gray-400">|</span>
+        <span class="text-[10px] uppercase font-bold tracking-wider text-secondary-light whitespace-nowrap">Open 24 Hours, 7 Days a Week</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header id="navbar" class="sticky top-0 z-50 transition-all duration-300 bg-white/95 md:bg-transparent md:backdrop-blur-sm py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <a href="index.html" class="flex items-center space-x-2 shrink-0">
+        <img src="images/logo.png" alt="Ananya Express" class="h-10 w-10 sm:h-11 sm:w-11 object-contain rounded-lg bg-white p-0.5 shadow-sm border border-gray-150" />
+        <div>
+          <span class="text-base font-extrabold tracking-tight text-primary font-display block leading-none">Ananya</span>
+          <span class="text-[9px] font-bold uppercase tracking-widest text-secondary block mt-0.5">Express</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex space-x-5 items-center">
+        <a href="index.html" class="text-primary hover:text-secondary font-bold text-xs uppercase tracking-wider transition-colors">Home</a>
+        <a href="fleet.html" class="text-primary hover:text-secondary font-bold text-xs uppercase tracking-wider transition-colors">Our Fleet</a>
+        <a href="packages.html" class="text-primary hover:text-secondary font-bold text-xs uppercase tracking-wider transition-colors">Tour Packages</a>
+        <a href="index.html#sightseeing" class="text-primary hover:text-secondary font-bold text-xs uppercase tracking-wider transition-colors">Sightseeing</a>
+        <a href="index.html#contact" class="text-primary hover:text-secondary font-bold text-xs uppercase tracking-wider transition-colors">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center space-x-3 shrink-0">
+        <a href="tel:8269743434" class="flex items-center text-primary hover:text-secondary font-bold text-xs transition-colors">
+          <i data-lucide="phone" class="h-3.5 w-3.5 mr-1 text-secondary"></i>
+          <span>8269743434</span>
+        </a>
+        <a href="https://wa.me/918269743434?text=Hello%20Ananya%20Express,%20I%20want%20to%20enquire%20about%20a%20taxi%20booking." target="_blank" rel="noopener noreferrer" class="bg-whatsapp hover:bg-whatsapp-dark text-white font-bold py-1.5 px-3.5 rounded-lg flex items-center shadow-sm text-xs transition-colors whitespace-nowrap">
+          <i data-lucide="message-circle" class="h-3.5 w-3.5 mr-1.5"></i>
+          <span>WhatsApp</span>
+        </a>
+        <button onclick="openBookingModal()" class="bg-secondary hover:bg-secondary-light text-white font-bold py-1.5 px-4 rounded-lg shadow-sm text-xs transition-all hover:scale-105 cursor-pointer whitespace-nowrap flex items-center justify-center">
+          Book Now
+        </button>
+      </div>
+
+      <div class="flex lg:hidden items-center space-x-2">
+        <a href="tel:8269743434" class="p-2 text-primary-light hover:text-secondary">
+          <i data-lucide="phone" class="h-5 w-5"></i>
+        </a>
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2 rounded-md text-charcoal hover:text-primary hover:bg-light-bg focus:outline-none cursor-pointer" aria-label="Toggle menu">
+          <i data-lucide="menu" class="h-6 w-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-inner px-4 pt-2 pb-6 space-y-3 absolute top-full left-0 w-full animate-fade-in">
+      <a href="index.html" class="block px-3 py-2.5 rounded-md text-base font-semibold text-charcoal hover:bg-light-bg hover:text-primary">Home</a>
+      <a href="fleet.html" class="block px-3 py-2.5 rounded-md text-base font-semibold text-charcoal hover:bg-light-bg hover:text-primary">Our Fleet</a>
+      <a href="packages.html" class="block px-3 py-2.5 rounded-md text-base font-semibold text-charcoal hover:bg-light-bg hover:text-primary">Tour Packages</a>
+      <a href="index.html#sightseeing" class="block px-3 py-2.5 rounded-md text-base font-semibold text-charcoal hover:bg-light-bg hover:text-primary">Sightseeing</a>
+      <a href="index.html#contact" class="block px-3 py-2.5 rounded-md text-base font-semibold text-charcoal hover:bg-light-bg hover:text-primary">Contact</a>
+      <div class="pt-4 border-t border-gray-100 grid grid-cols-2 gap-3">
+        <a href="tel:8269743434" class="bg-primary text-white font-bold py-3 px-4 rounded-lg text-center flex items-center justify-center space-x-2 text-sm">
+          <i data-lucide="phone" class="h-4 w-4"></i>
+          <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/918269743434?text=Hello%20Ananya%20Express,%20I%20want%20to%20enquire%20about%20a%20taxi%20booking." target="_blank" rel="noopener noreferrer" class="bg-whatsapp text-white font-bold py-3 px-4 rounded-lg text-center flex items-center justify-center space-x-2 text-sm">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+      <button onclick="openBookingModal()" class="block w-full bg-secondary text-white font-bold py-3 px-4 rounded-lg text-center text-sm shadow-md cursor-pointer">
+        Book Your Taxi
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Article Container -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24">
+    
+    <!-- Back Link -->
+    <a href="blog.html" class="inline-flex items-center text-sm font-semibold text-primary hover:text-secondary mb-6 transition-colors">
+      <i data-lucide="arrow-left" class="h-4 w-4 mr-1"></i>
+      Back to Blog List
+    </a>
+
+    <!-- Article Container -->
+    <article class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-gray-150 space-y-6">
+      
+      <!-- Header Metadata -->
+      <div class="space-y-4 pb-6 border-b border-gray-100">
+        <span id="blog-category" class="inline-block bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase">
+          Temple Guides
+        </span>
+        <h1 id="blog-title" class="text-2xl sm:text-3xl font-extrabold text-primary font-display leading-tight">
+          How to Attend Mahakal Bhasma Aarti in Ujjain: Complete 2025 Guide
+        </h1>
+        
+        <div class="flex flex-wrap gap-4 text-xs font-semibold text-gray-400">
+          <div class="flex items-center">
+            <i data-lucide="user" class="h-4 w-4 mr-1 text-secondary"></i>
+            <span id="blog-author">Written by: Ananya Express Editorial</span>
+          </div>
+          <div class="flex items-center">
+            <i data-lucide="calendar" class="h-4 w-4 mr-1 text-secondary"></i>
+            <span id="blog-date">Published: October 15, 2025</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured AI Header Image -->
+      <div id="blog-img-container" class="rounded-2xl overflow-hidden shadow-md max-h-[460px] bg-slate-100 border border-gray-150 mb-6">
+        <img id="blog-featured-img" src="images/blog_airport_taxi.jpg" alt="Ananya Express Travel Guide" class="w-full h-full object-cover" />
+      </div>
+
+      <!-- Article Content Body -->
+      <div id="blog-content" class="text-charcoal text-sm sm:text-base leading-relaxed space-y-4 font-normal">
+        <!-- Dynamically populated -->
+      </div>
+
+      <!-- CTA Box inside Article -->
+      <div class="bg-cream rounded-xl p-6 sm:p-7 border border-amber-200 mt-8 space-y-4 shadow-sm">
+        <div class="flex items-center space-x-2 text-secondary font-bold text-xs uppercase tracking-wider">
+          <i data-lucide="sparkles" class="h-4 w-4"></i>
+          <span>Official 24/7 Travel Assistance in Ujjain</span>
+        </div>
+        <h3 class="text-lg sm:text-xl font-bold text-primary font-display">Planning Your Pilgrimage or Tour in Ujjain?</h3>
+        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Book clean, sanitized AC cabs with verified local chauffeurs at Ananya Express. We offer punctual Mahakal Darshan cabs, early morning 4:00 AM Bhasma Aarti pickups, Indore Airport transfers, Omkareshwar tours, and luxury Tempo Travellers for group yatras.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tel:+918269743434" class="bg-primary hover:bg-primary-light text-white font-bold py-2.5 px-5 rounded-xl text-xs flex items-center justify-center space-x-2 transition-colors shadow">
+            <i data-lucide="phone" class="h-4 w-4 text-accent"></i>
+            <span>Call: 8269743434</span>
+          </a>
+          <a href="tel:+917898328181" class="bg-primary-light hover:bg-primary text-white font-bold py-2.5 px-5 rounded-xl text-xs flex items-center justify-center space-x-2 transition-colors">
+            <i data-lucide="phone" class="h-4 w-4 text-accent"></i>
+            <span>Call: 7898328181</span>
+          </a>
+          <a id="blog-cta-wa" href="https://wa.me/918269743434" target="_blank" rel="noopener noreferrer" class="bg-whatsapp hover:bg-whatsapp-dark text-white font-bold py-2.5 px-5 rounded-xl text-xs flex items-center justify-center space-x-2 transition-colors shadow">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+          <a href="fleet.html" class="bg-white hover:bg-gray-50 text-primary border border-gray-200 font-bold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center space-x-1.5 transition-colors">
+            <i data-lucide="car" class="h-4 w-4 text-secondary"></i>
+            <span>View Fleet</span>
+          </a>
+        </div>
+      </div>
+
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-gray-300 pt-12 pb-24 md:pb-8 border-t-4 border-secondary text-center text-xs text-gray-400">
+    <p>&copy; 2026 Ananya Express. All rights reserved. • 24/7 Helpline: 8269743434 | 7898328181 • Email: <a href="mailto:ananyaexpress.8181@gmail.com" class="text-accent hover:underline">ananyaexpress.8181@gmail.com</a></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/blog-data.js"></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    let slug = urlParams.get('slug') || urlParams.get('id');
+    if (slug === 'blog-1') slug = 'top-10-tourist-places-ujjain';
+    if (slug === 'blog-2') slug = 'mahakal-bhasma-aarti-guide';
+    if (slug === 'blog-3') slug = 'ujjain-to-omkareshwar-road-trip';
+    if (!slug || (typeof BLOG_DATA !== 'undefined' && !BLOG_DATA[slug])) {
+      slug = 'indore-airport-to-ujjain-taxi-booking-guide';
+    }
+    const article = (typeof BLOG_DATA !== 'undefined' && BLOG_DATA[slug]) ? BLOG_DATA[slug] : null;
+
+    if (article) {
+      document.title = `${article.title} - Ananya Express`;
+      document.getElementById('blog-category').textContent = article.category;
+      document.getElementById('blog-title').textContent = article.title;
+      document.getElementById('blog-author').textContent = `Written by: ${article.author}`;
+      document.getElementById('blog-date').textContent = `Published: ${article.date}`;
+      
+      const featuredImg = document.getElementById('blog-featured-img');
+      if (featuredImg && article.image) {
+        featuredImg.src = article.image;
+        featuredImg.alt = article.title;
+      }
+
+      document.getElementById('blog-content').innerHTML = article.content;
+      document.getElementById('blog-cta-wa').href = `https://wa.me/918269743434?text=${encodeURIComponent('Hello Ananya Express, I am planning a trip after reading your blog post: "' + article.title + '".')}`;
+    }
+
+    lucide.createIcons();
+  </script>
+
+  <!-- Booking Contact Modal (Call or WhatsApp) -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 sm:p-8 relative border border-gray-100 animate-fade-in">
+      <button type="button" onclick="closeBookingModal()" class="absolute top-4 right-4 text-gray-400 hover:text-charcoal p-1.5 rounded-lg hover:bg-gray-100 transition-colors cursor-pointer" aria-label="Close modal">
+        <i data-lucide="x" class="h-5 w-5"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-14 h-14 bg-amber-50 rounded-full flex items-center justify-center mx-auto mb-3 border border-amber-200">
+          <i data-lucide="car" class="h-7 w-7 text-secondary"></i>
+        </div>
+        <h3 class="text-xl font-bold text-primary font-display">Book Your Taxi</h3>
+        <p class="text-xs text-gray-600 mt-1">Connect directly with our 24/7 team in Ujjain for instant confirmation &amp; best rates.</p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="tel:8269743434" class="flex items-center justify-between p-4 bg-primary hover:bg-primary-light text-white rounded-xl transition-all shadow-md group">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+              <i data-lucide="phone-call" class="h-5 w-5 text-accent"></i>
+            </div>
+            <div class="text-left">
+              <span class="text-xs text-gray-300 block font-medium">Option 1: Call Directly</span>
+              <span class="text-sm font-bold tracking-wide">8269743434</span>
+            </div>
+          </div>
+          <span class="text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-lg group-hover:bg-accent group-hover:text-primary transition-colors">Call Now</span>
+        </a>
+
+        <a href="https://wa.me/918269743434?text=Hello,%20I%20want%20to%20book%20a%20taxi%20in%20Ujjain.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 bg-whatsapp hover:bg-whatsapp-dark text-white rounded-xl transition-all shadow-md group">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+              <i data-lucide="message-circle" class="h-5 w-5"></i>
+            </div>
+            <div class="text-left">
+              <span class="text-xs text-green-100 block font-medium">Option 2: WhatsApp Now</span>
+              <span class="text-sm font-bold tracking-wide">Instant Chat &amp; Quote</span>
+            </div>
+          </div>
+          <span class="text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-lg group-hover:bg-white group-hover:text-whatsapp-dark transition-colors">Chat Now</span>
+        </a>
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-gray-100 flex items-center justify-center space-x-4 text-xs text-gray-500">
+        <span class="flex items-center"><i data-lucide="shield-check" class="h-3.5 w-3.5 text-secondary mr-1"></i> Verified Drivers</span>
+        <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 text-secondary mr-1"></i> 24/7 Available</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/booking.js"></script>
+</body>
+</html>

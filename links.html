@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Ananya Express Tours &amp; Travels | Official Links</title>
+  <meta name="description" content="Official Links for Ananya Express Tours &amp; Travels. Book your taxi on WhatsApp, call our 24/7 team, visit our website, and follow our travel updates.">
+  <meta name="theme-color" content="#07152B">
+  <meta name="google-site-verification" content="RuHfr66to71oRhw3_8jxL91KCHNP18-kABLElhjb08k">
+
+  <!-- Open Graph / Meta for Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ananya Express Tours &amp; Travels | Official Links">
+  <meta property="og:description" content="Book your taxi, explore destinations and discover unforgettable travel experiences with Ananya Express.">
+  <meta property="og:image" content="images/ananya_logo.png">
+  <meta property="og:url" content="https://www.ananyaexpress.com/links.html">
+
+  <link rel="icon" type="image/png" href="images/ananya_logo.png">
+
+  <!-- Premium Typography: Plus Jakarta Sans & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       Brand Design System - Extracted from Ananya Express Logo
+       Primary: Midnight Deep Navy (#07152B, #0A1C38, #0E2548)
+       Secondary: Royal Metallic Gold (#DFB15B, #F6E2AD, #C59A45)
+       Accents: WhatsApp Green (#25D366), Crisp White (#FFFFFF)
+       ========================================================================== */
+    :root {
+      --bg-dark-1: #050E1C;
+      --bg-dark-2: #0A1C36;
+      --bg-dark-3: #0F284D;
+      
+      --gold-primary: #DFB15B;
+      --gold-light: #F6E2AD;
+      --gold-dark: #B5852C;
+      --gold-gradient: linear-gradient(135deg, #DFB15B 0%, #F8E7BE 50%, #C59A45 100%);
+      --gold-glow: rgba(223, 177, 91, 0.35);
+
+      --card-bg: rgba(14, 32, 60, 0.72);
+      --card-bg-hover: rgba(18, 42, 78, 0.88);
+      --card-border: rgba(223, 177, 91, 0.22);
+      --card-border-hover: rgba(223, 177, 91, 0.65);
+      
+      --wa-green: #25D366;
+      --wa-green-dark: #128C7E;
+      --wa-green-glow: rgba(37, 211, 102, 0.4);
+
+      --text-white: #FFFFFF;
+      --text-light: #F1F5F9;
+      --text-muted: #94A3B8;
+      --text-gold: #DFB15B;
+
+      --shadow-sm: 0 4px 12px rgba(2, 8, 18, 0.35);
+      --shadow-card: 0 8px 24px rgba(2, 8, 20, 0.45);
+      --shadow-card-hover: 0 14px 36px rgba(2, 8, 24, 0.65);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-dark-1);
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(223, 177, 91, 0.16) 0%, transparent 55%),
+        radial-gradient(circle at 10% 30%, rgba(15, 40, 77, 0.6) 0%, transparent 45%),
+        radial-gradient(circle at 90% 75%, rgba(223, 177, 91, 0.12) 0%, transparent 45%),
+        linear-gradient(180deg, var(--bg-dark-1) 0%, var(--bg-dark-2) 50%, #030811 100%);
+      background-attachment: fixed;
+      color: var(--text-light);
+      line-height: 1.5;
+      padding: 20px 16px 110px; /* bottom padding for floating bar */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    /* Ambient travel background elements */
+    .travel-bg-decor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .flight-arc {
+      position: absolute;
+      top: -40px;
+      right: -80px;
+      width: 420px;
+      height: 420px;
+      opacity: 0.12;
+      stroke: var(--gold-primary);
+      fill: none;
+      stroke-dasharray: 8 8;
+    }
+
+    .compass-bg {
+      position: absolute;
+      bottom: 60px;
+      left: -100px;
+      width: 320px;
+      height: 320px;
+      opacity: 0.05;
+      fill: var(--gold-primary);
+    }
+
+    /* Main Container (Mobile-first, max-width ~480px on desktop) */
+    .container {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Top Share Bar */
+    .top-bar {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(14, 32, 60, 0.6);
+      border: 1px solid rgba(223, 177, 91, 0.25);
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-light);
+      backdrop-filter: blur(10px);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: #10B981;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #10B981;
+      animation: pulseDot 2s infinite;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(14, 32, 60, 0.7);
+      border: 1px solid rgba(223, 177, 91, 0.3);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-white);
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+      transition: all 0.2s ease;
+    }
+
+    .share-btn:hover {
+      background: rgba(223, 177, 91, 0.18);
+      border-color: var(--gold-primary);
+      transform: translateY(-1px);
+    }
+
+    .share-btn:active {
+      transform: scale(0.95);
+    }
+
+    .share-btn svg {
+      width: 15px;
+      height: 15px;
+      fill: var(--gold-primary);
+    }
+
+    /* Profile / Header Section */
+    .profile-section {
+      text-align: center;
+      margin-bottom: 24px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: fadeInUp 0.7s ease;
+    }
+
+    .logo-container {
+      position: relative;
+      width: 106px;
+      height: 106px;
+      margin-bottom: 14px;
+    }
+
+    .logo-ring {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: var(--gold-gradient);
+      box-shadow: 0 0 28px rgba(223, 177, 91, 0.35), 0 8px 20px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .logo-ring:hover {
+      transform: scale(1.04) rotate(1deg);
+    }
+
+    .logo-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #FFFFFF;
+      display: block;
+    }
+
+    .badge-verified-avatar {
+      position: absolute;
+      bottom: 2px;
+      right: 2px;
+      width: 26px;
+      height: 26px;
+      background: #0A1C38;
+      border: 2px solid var(--gold-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .badge-verified-avatar svg {
+      width: 15px;
+      height: 15px;
+      fill: var(--gold-primary);
+    }
+
+    /* Category Pill */
+    .category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, rgba(223, 177, 91, 0.15) 0%, rgba(14, 32, 60, 0.6) 100%);
+      border: 1px solid rgba(223, 177, 91, 0.4);
+      padding: 4px 14px;
+      border-radius: 16px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .category-badge span {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .business-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-white);
+      letter-spacing: 0.3px;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .business-subtitle {
+      font-size: 13.5px;
+      color: var(--gold-primary);
+      font-weight: 600;
+      font-style: italic;
+      margin-top: 5px;
+      letter-spacing: 0.2px;
+    }
+
+    .business-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      max-width: 420px;
+      line-height: 1.5;
+      font-weight: 400;
+      padding: 0 8px;
+    }
+
+    /* Quick Social Links Bar */
+    .social-row-wrap {
+      width: 100%;
+      margin: 18px 0 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .social-section-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(223, 177, 91, 0.85);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .social-section-title::before,
+    .social-section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(223, 177, 91, 0.3), transparent);
+    }
+
+    .social-icons-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .social-icon-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(14, 32, 60, 0.7);
+      border: 1px solid rgba(223, 177, 91, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+
+    .social-icon-btn svg {
+      width: 21px;
+      height: 21px;
+      transition: transform 0.25s ease;
+    }
+
+    .social-icon-btn.wa:hover {
+      background: #25D366;
+      border-color: #25D366;
+      box-shadow: 0 0 16px rgba(37, 211, 102, 0.55);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.wa svg {
+      fill: #25D366;
+    }
+
+    .social-icon-btn.wa:hover svg {
+      fill: #FFFFFF;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn.insta:hover {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      border-color: #dc2743;
+      box-shadow: 0 0 16px rgba(220, 39, 67, 0.55);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.insta svg {
+      fill: #E4405F;
+    }
+
+    .social-icon-btn.insta:hover svg {
+      fill: #FFFFFF;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn.phone:hover {
+      background: var(--gold-gradient);
+      border-color: var(--gold-light);
+      box-shadow: 0 0 16px var(--gold-glow);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.phone svg {
+      fill: var(--gold-primary);
+    }
+
+    .social-icon-btn.phone:hover svg {
+      fill: #07152B;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn.web:hover {
+      background: #1E3E62;
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 16px rgba(30, 62, 98, 0.6);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.web svg {
+      fill: #60A5FA;
+    }
+
+    .social-icon-btn.web:hover svg {
+      fill: #FFFFFF;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn.gmaps:hover {
+      background: #EA4335;
+      border-color: #EA4335;
+      box-shadow: 0 0 16px rgba(234, 67, 53, 0.55);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.gmaps svg {
+      fill: #EA4335;
+    }
+
+    .social-icon-btn.gmaps:hover svg {
+      fill: #FFFFFF;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn.greview:hover {
+      background: #F59E0B;
+      border-color: #F59E0B;
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.55);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn.greview svg {
+      fill: #F59E0B;
+    }
+
+    .social-icon-btn.greview:hover svg {
+      fill: #FFFFFF;
+      transform: scale(1.1);
+    }
+
+    .social-icon-btn:active {
+      transform: scale(0.94);
+    }
+
+    /* Main Interactive Cards Stack */
+    .links-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 16px;
+      border-radius: 18px;
+      text-decoration: none;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow-card);
+      transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    /* Shine effect across cards on hover */
+    .link-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+      transform: skewX(-22deg);
+      transition: left 0.7s ease;
+      pointer-events: none;
+    }
+
+    .link-card:hover::before {
+      left: 150%;
+    }
+
+    .link-card:hover {
+      background: var(--card-bg-hover);
+      border-color: var(--card-border-hover);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card-hover);
+    }
+
+    .link-card:active {
+      transform: scale(0.98);
+    }
+
+    .card-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .card-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(223, 177, 91, 0.12);
+      border: 1px solid rgba(223, 177, 91, 0.25);
+      transition: all 0.25s ease;
+    }
+
+    .card-icon-box svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .card-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      text-align: left;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      line-height: 1.35;
+    }
+
+    .card-arrow {
+      margin-left: 10px;
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(223, 177, 91, 0.7);
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .card-arrow svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .link-card:hover .card-arrow {
+      color: var(--gold-light);
+      transform: translateX(3px);
+    }
+
+    /* ==========================================================================
+       Specific Card Customizations
+       ========================================================================== */
+
+    /* Card 1: WhatsApp Booking (MOST VISUALLY PROMINENT) */
+    .card-whatsapp-prominent {
+      background: linear-gradient(135deg, rgba(16, 85, 48, 0.88) 0%, rgba(10, 48, 28, 0.95) 100%);
+      border: 1.5px solid rgba(37, 211, 102, 0.65);
+      box-shadow: 0 8px 26px rgba(37, 211, 102, 0.28), 0 0 18px rgba(37, 211, 102, 0.15);
+      position: relative;
+    }
+
+    .card-whatsapp-prominent:hover {
+      background: linear-gradient(135deg, rgba(20, 105, 58, 0.95) 0%, rgba(12, 58, 34, 0.98) 100%);
+      border-color: #25D366;
+      box-shadow: 0 12px 34px rgba(37, 211, 102, 0.45), 0 0 25px rgba(37, 211, 102, 0.3);
+    }
+
+    .card-whatsapp-prominent .card-icon-box {
+      background: #FFFFFF;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-whatsapp-prominent .card-icon-box svg {
+      fill: #25D366;
+    }
+
+    .card-whatsapp-prominent .card-title {
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .card-whatsapp-prominent .card-subtitle {
+      color: #C6F6D5;
+      font-weight: 500;
+    }
+
+    .card-whatsapp-prominent .card-arrow {
+      color: #FFFFFF;
+    }
+
+    /* Small "Instant Reply" pill on WhatsApp card */
+    .highlight-pill {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #064E3B;
+      background: #A7F3D0;
+      padding: 1.5px 7px;
+      border-radius: 10px;
+      margin-left: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    }
+
+    /* Card 2: Call Us */
+    .card-call .card-icon-box {
+      background: rgba(223, 177, 91, 0.18);
+      border-color: rgba(223, 177, 91, 0.4);
+      color: var(--gold-primary);
+    }
+
+    .card-call:hover .card-icon-box {
+      background: var(--gold-gradient);
+      color: #07152B;
+    }
+
+    /* Card 3: Official Website */
+    .card-website .card-icon-box {
+      background: rgba(30, 62, 98, 0.45);
+      border-color: rgba(96, 165, 250, 0.3);
+      color: #60A5FA;
+    }
+
+    .card-website:hover .card-icon-box {
+      background: #2563EB;
+      color: #FFFFFF;
+      border-color: #60A5FA;
+    }
+
+    /* Card 4: Instagram */
+    .card-instagram .card-icon-box {
+      background: rgba(225, 48, 108, 0.15);
+      border-color: rgba(225, 48, 108, 0.35);
+      color: #E1306C;
+    }
+
+    .card-instagram:hover .card-icon-box {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+
+    /* Card 5: Google Review (5-Star Experience Portal) */
+    .card-review {
+      background: linear-gradient(135deg, rgba(22, 28, 48, 0.78) 0%, rgba(35, 28, 14, 0.85) 100%);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+    }
+
+    .card-review:hover {
+      background: linear-gradient(135deg, rgba(28, 36, 62, 0.95) 0%, rgba(45, 35, 16, 0.96) 100%);
+      border-color: #F59E0B;
+      box-shadow: 0 12px 36px rgba(245, 158, 11, 0.3);
+    }
+
+    .card-review .card-icon-box {
+      background: rgba(245, 158, 11, 0.16);
+      border-color: rgba(245, 158, 11, 0.45);
+      color: #F59E0B;
+    }
+
+    .card-review:hover .card-icon-box {
+      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.5);
+    }
+
+    .review-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #78350F;
+      background: #FDE68A;
+      padding: 1.5px 7px;
+      border-radius: 10px;
+      margin-left: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    }
+
+    /* Card 6: Google Maps Location */
+    .card-maps {
+      background: linear-gradient(135deg, rgba(14, 32, 60, 0.75) 0%, rgba(18, 28, 45, 0.82) 100%);
+      border: 1px solid rgba(66, 133, 244, 0.32);
+    }
+
+    .card-maps:hover {
+      background: linear-gradient(135deg, rgba(18, 42, 80, 0.92) 0%, rgba(26, 38, 60, 0.95) 100%);
+      border-color: #4285F4;
+      box-shadow: 0 12px 36px rgba(66, 133, 244, 0.28);
+    }
+
+    .card-maps .card-icon-box {
+      background: rgba(234, 67, 53, 0.14);
+      border-color: rgba(234, 67, 53, 0.38);
+      color: #EA4335;
+    }
+
+    .card-maps:hover .card-icon-box {
+      background: linear-gradient(135deg, #EA4335 0%, #FBBC05 50%, #34A853 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: 0 0 16px rgba(234, 67, 53, 0.45);
+    }
+
+    .maps-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #1E3A8A;
+      background: #BFDBFE;
+      padding: 1.5px 7px;
+      border-radius: 10px;
+      margin-left: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    }
+
+    /* Quick Booking Highlights strip */
+    .highlights-strip {
+      width: 100%;
+      margin: 20px 0 12px;
+      display: grid;
+      grid-cols: 3;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      animation: fadeInUp 0.9s ease;
+    }
+
+    .highlight-item {
+      background: rgba(14, 32, 60, 0.55);
+      border: 1px solid rgba(223, 177, 91, 0.15);
+      border-radius: 12px;
+      padding: 10px 6px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      backdrop-filter: blur(8px);
+    }
+
+    .highlight-item svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--gold-primary);
+    }
+
+    .highlight-item span {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-light);
+      line-height: 1.2;
+    }
+
+    /* Footer Section */
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      animation: fadeIn 1s ease;
+    }
+
+    .footer-line-1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.2px;
+    }
+
+    .footer-line-2 {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .footer-divider {
+      width: 60px;
+      height: 2px;
+      background: var(--gold-gradient);
+      margin: 8px 0;
+      border-radius: 2px;
+      opacity: 0.6;
+    }
+
+    .footer-copy {
+      font-size: 11px;
+      color: #64748B;
+      letter-spacing: 0.2px;
+    }
+
+    .footer-location {
+      font-size: 10.5px;
+      color: #94A3B8;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 4px;
+    }
+
+    .footer-location svg {
+      width: 12px;
+      height: 12px;
+      fill: var(--gold-primary);
+    }
+
+    /* Sticky Bottom Quick WhatsApp Action (Always Accessible) */
+    .floating-wa-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 440px;
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      color: #FFFFFF;
+      padding: 13px 20px;
+      border-radius: 35px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.5), 0 2px 8px rgba(0, 0, 0, 0.4);
+      z-index: 100;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .floating-wa-bar:hover {
+      background: linear-gradient(135deg, #2ae26d 0%, #159f8e 100%);
+      transform: translateX(-50%) translateY(-2px);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.65);
+    }
+
+    .floating-wa-bar:active {
+      transform: translateX(-50%) scale(0.97);
+    }
+
+    .floating-wa-bar svg {
+      width: 22px;
+      height: 22px;
+      fill: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    /* Toast Notification (Copy link / share feedback) */
+    .toast {
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      background: #0A1C38;
+      color: var(--text-white);
+      border: 1px solid var(--gold-primary);
+      padding: 10px 22px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 999;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), 0 0 15px var(--gold-glow);
+      transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .toast svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--gold-primary);
+    }
+
+    /* Keyframe Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.7; }
+    }
+
+    /* Mobile fine tuning */
+    @media (max-width: 360px) {
+      body {
+        padding: 16px 12px 105px;
+      }
+      .business-title {
+        font-size: 19px;
+      }
+      .card-title {
+        font-size: 14.5px;
+      }
+      .card-subtitle {
+        font-size: 11.5px;
+      }
+      .floating-wa-bar {
+        font-size: 13.5px;
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Decorative Travel Visuals in Background -->
+  <div class="travel-bg-decor" aria-hidden="true">
+    <!-- Flight Path Arc -->
+    <svg class="flight-arc" viewBox="0 0 200 200">
+      <path d="M 10,180 Q 110,10 190,10" />
+    </svg>
+    <!-- Compass Rose Silhouette -->
+    <svg class="compass-bg" viewBox="0 0 24 24">
+      <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+    </svg>
+  </div>
+
+  <div class="container">
+
+    <!-- Top Status & Share Bar -->
+    <div class="top-bar">
+      <div class="status-chip" title="Active Booking Status">
+        <span class="status-dot"></span>
+        <span>24/7 Booking Active</span>
+      </div>
+
+      <button class="share-btn" id="shareBtn" aria-label="Share Link">
+        <svg viewBox="0 0 24 24">
+          <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/>
+        </svg>
+        <span>Share</span>
+      </button>
+    </div>
+
+    <!-- Header / Brand Section -->
+    <header class="profile-section">
+      <!-- Logo Container -->
+      <div class="logo-container">
+        <div class="logo-ring">
+          <img class="logo-img" src="images/ananya_logo.png" alt="Ananya Express Tours &amp; Travels" onerror="this.onerror=null; this.src='images/logo.png';">
+        </div>
+        <div class="badge-verified-avatar" title="Official Verified Business">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Premium Category Badge -->
+      <div class="category-badge">
+        <span>TRAVEL • TAXI • TOUR PACKAGES</span>
+      </div>
+
+      <!-- Business Name -->
+      <h1 class="business-title">
+        <span>ANANYA EXPRESS</span>
+        <span style="font-weight: 500; font-size: 19px; color: var(--gold-primary);">TOURS &amp; TRAVELS</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="business-subtitle">"Your Journey, Our Responsibility."</p>
+
+      <!-- Short Description -->
+      <p class="business-desc">
+        Book your taxi, explore destinations and discover unforgettable travel experiences with Ananya Express.
+      </p>
+    </header>
+
+    <!-- Main Link Cards (In Exact Order) -->
+    <main class="links-stack" aria-label="Official Links">
+
+      <!-- 01. WhatsApp Booking (MOST VISUALLY PROMINENT) -->
+      <a href="https://wa.me/918269743434" target="_blank" rel="noopener noreferrer" class="link-card card-whatsapp-prominent" aria-label="Book Your Taxi on WhatsApp">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- WhatsApp SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.57 4.185 1.564 5.938l-1.564 5.714 5.864-1.538c1.691.921 3.63 1.458 5.698 1.458 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title-row">
+              <span class="card-title">Book Your Taxi on WhatsApp</span>
+              <span class="highlight-pill">Instant</span>
+            </div>
+            <span class="card-subtitle">Chat with us for taxi bookings and tour enquiries.</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+      <!-- 02. Call Us -->
+      <a href="tel:+918269743434" class="link-card card-call" aria-label="Call Ananya Express">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- Phone Call SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.93c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.55c0-.55-.45-1-.99-1z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <span class="card-title">Call Ananya Express</span>
+            <span class="card-subtitle">Speak directly: 8269743434 | 7898328181</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+      <!-- 03. Official Website -->
+      <a href="https://www.ananyaexpress.com/" target="_blank" rel="noopener noreferrer" class="link-card card-website" aria-label="Visit Our Official Website">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- Globe Website SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <span class="card-title">Visit Our Official Website</span>
+            <span class="card-subtitle">Explore our taxi services, destinations and tour packages.</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+      <!-- 04. Instagram -->
+      <a href="https://www.instagram.com/ananya_enterprises8181/" target="_blank" rel="noopener noreferrer" class="link-card card-instagram" aria-label="Follow Us on Instagram">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- Instagram SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <span class="card-title">Follow Us on Instagram</span>
+            <span class="card-subtitle">Explore our travel updates, destinations and experiences.</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+      <!-- 05. Rate & Review Us on Google (Interactive 5★ Review Portal) -->
+      <a href="review.html" class="link-card card-review" aria-label="Rate and Review Us on Google">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- Star SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title-row">
+              <span class="card-title">Rate Us on Google</span>
+              <span class="review-pill">★ 5.0 Rating</span>
+            </div>
+            <span class="card-subtitle">Generate instant review &amp; share your travel experience.</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+      <!-- 06. Google Maps Location -->
+      <a href="https://share.google/Ggm5bgu4egVexeSCQ" target="_blank" rel="noopener noreferrer" class="link-card card-maps" aria-label="Find Ananya Express on Google Maps">
+        <div class="card-left">
+          <div class="card-icon-box">
+            <!-- Google Maps Location Pin SVG Icon -->
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title-row">
+              <span class="card-title">Our Office on Google Maps</span>
+              <span class="maps-pill">Location</span>
+            </div>
+            <span class="card-subtitle">B3/270 Adarsh Nagar, Dewas Road, Nagziri, Ujjain</span>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </div>
+      </a>
+
+    </main>
+
+    <!-- Social Media Section -->
+    <div class="social-row-wrap" aria-label="Social Media">
+      <div class="social-section-title">
+        <span>Stay Connected With Us</span>
+      </div>
+
+      <div class="social-icons-bar">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/918269743434" target="_blank" rel="noopener noreferrer" class="social-icon-btn wa" title="Chat on WhatsApp (8269743434)">
+          <svg viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.57 4.185 1.564 5.938l-1.564 5.714 5.864-1.538c1.691.921 3.63 1.458 5.698 1.458 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/ananya_enterprises8181/" target="_blank" rel="noopener noreferrer" class="social-icon-btn insta" title="Follow on Instagram (@ananya_enterprises8181)">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+
+        <!-- Phone Call -->
+        <a href="tel:+918269743434" class="social-icon-btn phone" title="Call Us Directly (8269743434)">
+          <svg viewBox="0 0 24 24">
+            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 3.93c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.55c0-.55-.45-1-.99-1z"/>
+          </svg>
+        </a>
+
+        <!-- Official Website -->
+        <a href="https://www.ananyaexpress.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn web" title="Visit ananyaexpress.com">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+          </svg>
+        </a>
+
+        <!-- Google Maps Location -->
+        <a href="https://share.google/Ggm5bgu4egVexeSCQ" target="_blank" rel="noopener noreferrer" class="social-icon-btn gmaps" title="Find Office on Google Maps">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+        </a>
+
+        <!-- Google Reviews -->
+        <a href="review.html" class="social-icon-btn greview" title="Write a 5★ Google Review">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Highlights Strip -->
+    <div class="highlights-strip" aria-label="Key Features">
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+        </svg>
+        <span>Clean AC Fleet</span>
+      </div>
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+        </svg>
+        <span>Verified Drivers</span>
+      </div>
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+        </svg>
+        <span>24/7 Available</span>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-line-1">"Thank you for choosing Ananya Express Tours &amp; Travels."</p>
+      <p class="footer-line-2">"Making every journey memorable."</p>
+      
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-location">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+        </svg>
+        <span>Head Office: Dewas Road, Nagziri, Ujjain (M.P.)</span>
+      </div>
+
+      <p class="footer-copy">Copyright &copy; 2026 Ananya Express Tours &amp; Travels. All Rights Reserved. • <a href="sitemap.html" style="color: #94A3B8; text-decoration: underline;">Sitemap</a></p>
+    </footer>
+
+  </div>
+
+  <!-- Sticky Bottom Quick Action (Direct WhatsApp Booking) -->
+  <a href="https://wa.me/918269743434?text=Hello%20Ananya%20Express,%20I%20want%20to%20book%20a%20taxi%20/%20tour%20package." target="_blank" rel="noopener noreferrer" class="floating-wa-bar" aria-label="Chat Directly on WhatsApp">
+    <!-- WhatsApp Icon -->
+    <svg viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.57 4.185 1.564 5.938l-1.564 5.714 5.864-1.538c1.691.921 3.63 1.458 5.698 1.458 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    <span>Book Taxi on WhatsApp</span>
+  </a>
+
+  <!-- Toast Notification Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24">
+      <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+    </svg>
+    <span id="toastText">Link copied to clipboard!</span>
+  </div>
+
+  <!-- Client-side Interactions -->
+  <script>
+    const shareBtn = document.getElementById('shareBtn');
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toastText');
+
+    function showToast(message) {
+      toastText.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2400);
+    }
+
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        const shareData = {
+          title: 'Ananya Express Tours & Travels | Official Links',
+          text: 'Book clean cars, local sightseeing, Mahakal Darshan and outstation trips with Ananya Express:',
+          url: window.location.href.startsWith('http') ? window.location.href : 'https://www.ananyaexpress.com/links.html'
+        };
+
+        if (navigator.share && navigator.canShare && navigator.canShare(shareData)) {
+          try {
+            await navigator.share(shareData);
+            return;
+          } catch (err) {
+            if (err.name === 'AbortError') return;
+          }
+        }
+
+        // Fallback: Clipboard copy
+        const copyUrl = shareData.url;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(copyUrl).then(() => {
+            showToast('Link copied to clipboard!');
+          }).catch(() => {
+            fallbackCopy(copyUrl);
+          });
+        } else {
+          fallbackCopy(copyUrl);
+        }
+      });
+    }
+
+    function fallbackCopy(text) {
+      const tempInput = document.createElement('input');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Link copied to clipboard!');
+      } catch (err) {
+        showToast('Failed to copy link');
+      }
+      document.body.removeChild(tempInput);
+    }
+  </script>
+
+</body>
+</html>
