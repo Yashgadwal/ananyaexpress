@@ -8,6 +8,20 @@
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="images/logo.png">
   <title>Travel Article - Ananya Express</title>
+  <meta name="description" content="Travel guides, Mahakal Darshan tips, and taxi booking insights from Ananya Express Ujjain and Indore.">
+  <meta name="robots" content="noindex, follow">
+  <script>
+    (function() {
+      var p = new URLSearchParams(window.location.search);
+      var s = p.get('slug') || p.get('id');
+      if (s === 'blog-1') s = 'top-10-tourist-places-ujjain';
+      if (s === 'blog-2') s = 'mahakal-bhasma-aarti-guide';
+      if (s === 'blog-3') s = 'ujjain-to-omkareshwar-road-trip';
+      if (s && /^[a-z0-9-]+$/i.test(s)) {
+        window.location.replace('/blog/' + encodeURIComponent(s));
+      }
+    })();
+  </script>
   <meta name="google-site-verification" content="XxfmS1PqkmHPZfAPhIsuRGFDsFguRjaO12SHqtmL7hQ" />
   <meta name="google-site-verification" content="RuHfr66to71oRhw3_8jxL91KCHNP18-kABLElhjb08k" />
   

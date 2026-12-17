@@ -1,0 +1,92 @@
+{
+  "domain": "https://www.ananyaexpress.in",
+  "updatedAt": "2026-12-17",
+  "corePages": {
+    "/": {
+      "primaryKeyword": "Ananya Express Ujjain Indore taxi service",
+      "secondaryKeywords": ["reliable taxi service Ujjain", "Mahakal darshan cab", "Indore airport taxi Ujjain"],
+      "intent": "brand + hub"
+    },
+    "/fleet": {
+      "primaryKeyword": "taxi fleet Ujjain Indore Dzire Ertiga Innova Tempo Traveller",
+      "secondaryKeywords": ["Innova Crysta taxi Ujjain", "Force Urbania rental Ujjain", "Tempo Traveller Ujjain"],
+      "intent": "commercial comparison"
+    },
+    "/packages": {
+      "primaryKeyword": "Ujjain tour packages Madhya Pradesh",
+      "secondaryKeywords": ["Mahakal Darshan tour package", "Ujjain Omkareshwar tour package", "Maheshwar Mandu cab package"],
+      "intent": "commercial packages"
+    },
+    "/blog": {
+      "primaryKeyword": "Ujjain and Indore travel guides taxi tips",
+      "secondaryKeywords": ["Mahakal darshan travel blog", "Ujjain sightseeing itinerary"],
+      "intent": "informational hub"
+    }
+  },
+  "locationLandingPages": {
+    "/taxi-service-in-ujjain": {
+      "location": "Ujjain",
+      "primaryKeyword": "best taxi service in Ujjain",
+      "secondaryKeywords": ["cab service in Ujjain", "24/7 taxi Ujjain", "Ujjain taxi booking number", "Ujjain railway station cab"],
+      "intent": "transactional"
+    },
+    "/tours-and-travels-in-ujjain": {
+      "location": "Ujjain",
+      "primaryKeyword": "tours and travels in Ujjain",
+      "secondaryKeywords": ["Ujjain travel agency", "Mahakaleshwar tour operator Ujjain", "Ujjain pilgrimage tour packages"],
+      "intent": "commercial"
+    },
+    "/car-rental-in-ujjain": {
+      "location": "Ujjain",
+      "primaryKeyword": "car rental in Ujjain",
+      "secondaryKeywords": ["chauffeur driven car hire Ujjain", "Innova Crysta rental Ujjain", "sedan SUV hire Ujjain"],
+      "intent": "transactional"
+    },
+    "/ujjain-local-sightseeing": {
+      "location": "Ujjain",
+      "primaryKeyword": "Ujjain local sightseeing taxi",
+      "secondaryKeywords": ["Ujjain 1 day darshan cab", "Mahakal Lok sightseeing taxi", "Ujjain temple tour cab"],
+      "intent": "transactional"
+    },
+    "/ujjain-to-indore-taxi": {
+      "location": "Ujjain",
+      "primaryKeyword": "Ujjain to Indore taxi",
+      "secondaryKeywords": ["Ujjain to Indore airport cab", "Ujjain to Indore one way taxi", "Ujjain to Indore distance by cab"],
+      "intent": "transactional"
+    },
+    "/ujjain-to-omkareshwar-taxi": {
+      "location": "Ujjain",
+      "primaryKeyword": "Ujjain to Omkareshwar taxi",
+      "secondaryKeywords": ["Ujjain to Omkareshwar round trip cab", "two Jyotirlinga taxi tour", "Ujjain Omkareshwar car rental"],
+      "intent": "transactional"
+    },
+    "/taxi-service-in-indore": {
+      "location": "Indore",
+      "primaryKeyword": "best taxi service in Indore",
+      "secondaryKeywords": ["cab service in Indore", "Indore outstation cab service", "one way taxi in Indore", "Indore local sightseeing taxi"],
+      "intent": "transactional"
+    },
+    "/tours-and-travels-in-indore": {
+      "location": "Indore",
+      "primaryKeyword": "tours and travels in Indore",
+      "secondaryKeywords": ["Indore travel agency for Ujjain Omkareshwar", "Indore tour operator", "MP pilgrimage tour from Indore"],
+      "intent": "commercial"
+    },
+    "/car-rental-in-indore": {
+      "location": "Indore",
+      "primaryKeyword": "car rental in Indore",
+      "secondaryKeywords": ["Indore car hire with driver", "SUV Innova Tempo Traveller rental Indore", "corporate cab rental Indore"],
+      "intent": "transactional"
+    },
+    "/indore-to-ujjain-taxi": {
+      "location": "Indore",
+      "primaryKeyword": "Indore to Ujjain taxi",
+      "secondaryKeywords": ["Indore to Mahakaleshwar Temple taxi", "Indore airport to Ujjain cab", "Indore to Ujjain one way cab"],
+      "intent": "transactional"
+    }
+  },
+  "keywordReservationRules": [
+    "Never target a primary keyword assigned to a location landing page or existing blog post with a new blog post.",
+    "Informational blog posts must target long-tail, question-based, route-specific, or itinerary-specific queries and link up to the assigned commercial landing page."
+  ]
+}

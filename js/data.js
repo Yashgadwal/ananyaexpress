@@ -4,23 +4,23 @@
 
 const websiteSettings = {
   businessName: 'Ananya Express',
-  tagline: 'Reliable Taxi & Tour Services in Ujjain',
+  tagline: 'Reliable Taxi & Tour Services in Ujjain & Indore',
   phone: '8269743434',
   whatsApp: '8269743434',
   email: 'ananyaexpress.8181@gmail.com',
   address: 'B3/270 Adarsh Nagar, Dewas Road, Landmark Near Nagziri Thana, Ujjain, Madhya Pradesh, India.',
   landmark: 'Near Nagziri Thana, Dewas Road, Ujjain',
   businessHours: 'Open 24 Hours, 7 Days a Week',
-  heroHeading: 'Reliable Taxi & Tour Services in Ujjain',
-  heroDescription: 'Book clean cars, professional chauffeurs, and customized travel services for local sightseeing, Mahakal Darshan, airport transfers, and outstation trips.',
-  aboutText: 'Ananya Express provides dependable taxi, car rental, and tour services across Ujjain and nearby destinations. With professional drivers, clean vehicles, and 24-hour support, we help individuals, families, and groups travel safely and comfortably.',
+  heroHeading: 'Reliable Taxi & Tour Services in Ujjain & Indore',
+  heroDescription: 'Book clean cars, professional chauffeurs, and customized travel services for local sightseeing, Mahakal Darshan, Indore Airport transfers, and outstation trips.',
+  aboutText: 'Ananya Express provides dependable taxi, car rental, and tour services across Ujjain, Indore, Omkareshwar, and Madhya Pradesh from our head office in Ujjain. With professional drivers, clean vehicles, and 24-hour support, we help individuals, families, and groups travel safely and comfortably.',
   experienceYears: 10,
   tripsCompleted: 15000,
   fleetSize: 25,
   socialFacebook: 'https://facebook.com/ananyaexpress',
   socialInstagram: 'https://instagram.com/ananyaexpress',
   socialTwitter: 'https://twitter.com/ananyaexpress',
-  googleMaps: 'https://maps.google.com/?q=Adarsh+Nagar+Nagziri+Dewas+Road+Ujjain',
+  googleMaps: 'https://share.google/eKSkWlv0mxRZNX9H1',
   whatsappDefaultMsg: 'Hello, I want to book a taxi in Ujjain. Please share the details.'
 };
 

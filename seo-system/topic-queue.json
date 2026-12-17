@@ -1,0 +1,110 @@
+{
+  "rotationPolicy": "2 Ujjain articles + 1 Indore article per day (periodically rotated toward Indore/Omkareshwar growth opportunities)",
+  "queue": [
+    {
+      "location": "Ujjain",
+      "category": "Station & Transit",
+      "primaryKeyword": "Nanakheda Bus Stand Ujjain taxi service",
+      "title": "Nanakheda Bus Stand & Freeganj to Mahakal Temple Cab Guide: 24/7 Local Pickup Tips",
+      "targetServicePage": "/taxi-service-in-ujjain"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Pilgrimage Travel",
+      "primaryKeyword": "Ujjain Bhartrihari Caves and Gadkalika taxi tour",
+      "title": "Bhartrihari Caves, Gadkalika & Siddhawat Ujjain: Hidden Heritage Loop by Private Cab",
+      "targetServicePage": "/ujjain-local-sightseeing"
+    },
+    {
+      "location": "Indore",
+      "category": "Indore Sightseeing",
+      "primaryKeyword": "Indore 1 day local sightseeing taxi itinerary",
+      "title": "Complete 1-Day Indore Sightseeing Cab Itinerary: Rajwada, Lal Bagh, Khajrana Ganesh & 56 Dukan",
+      "targetServicePage": "/taxi-service-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Outstation",
+      "primaryKeyword": "Ujjain to Dewas Tekri Mata Mandir taxi",
+      "title": "Ujjain to Dewas Chamunda Tekri Mata Mandir Taxi Guide: Ropeway Timings, Route & Half-Day Cab",
+      "targetServicePage": "/tours-and-travels-in-ujjain"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Puja & Rituals",
+      "primaryKeyword": "Kalsarp Dosh Puja Ujjain Ram Ghat taxi guide",
+      "title": "Kalsarp Dosh & Pitra Dosh Puja in Ujjain: Best Ghats, Timings & Morning Cab Logistics",
+      "targetServicePage": "/ujjain-local-sightseeing"
+    },
+    {
+      "location": "Indore",
+      "category": "Indore Outstation",
+      "primaryKeyword": "Indore to Omkareshwar same day taxi",
+      "title": "Indore to Omkareshwar Same-Day Taxi Guide: Simrol Ghat Route, Darshan & Narmada Boating",
+      "targetServicePage": "/tours-and-travels-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Outstation",
+      "primaryKeyword": "Ujjain to Pitra Parvat and Gommatgiri taxi",
+      "title": "Ujjain to Pitra Parvat & Gommatgiri Half-Day Road Trip: Scenic Hill Temples Near Indore",
+      "targetServicePage": "/ujjain-to-indore-taxi"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Group Travel",
+      "primaryKeyword": "Force Urbania rental Ujjain for VIP pilgrimage",
+      "title": "Force Urbania 13-Seater Rental in Ujjain: VIP Family & Corporate Pilgrimage Van Guide",
+      "targetServicePage": "/car-rental-in-ujjain"
+    },
+    {
+      "location": "Indore",
+      "category": "Indore Outstation",
+      "primaryKeyword": "Indore to Mandu Jahaz Mahal weekend cab",
+      "title": "Indore to Mandu One-Day Road Trip by Cab: Jahaz Mahal, Hindola Mahal & Monsoon Travel Guide",
+      "targetServicePage": "/car-rental-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Outstation",
+      "primaryKeyword": "Ujjain to Ratlam and Mandsaur Pashupatinath taxi",
+      "title": "Ujjain to Mandsaur Pashupatinath & Gandhi Sagar Dam Road Trip by Outstation Cab",
+      "targetServicePage": "/tours-and-travels-in-ujjain"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Family Travel",
+      "primaryKeyword": "Ujjain 2 day family itinerary with kids and elders",
+      "title": "Relaxed 2-Day Ujjain Pilgrimage Plan with Kids & Grandparents: Pace, Rest Breaks & Cab Tips",
+      "targetServicePage": "/ujjain-local-sightseeing"
+    },
+    {
+      "location": "Indore",
+      "category": "Corporate & City",
+      "primaryKeyword": "Indore to Pithampur and Super Corridor corporate cab",
+      "title": "Executive Car Rental in Indore for Super Corridor, Vijay Nagar & Pithampur Business Visits",
+      "targetServicePage": "/car-rental-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Outstation",
+      "primaryKeyword": "Ujjain to Pachmarhi hill station taxi tour",
+      "title": "Ujjain to Pachmarhi 3-Day Family Road Trip by Innova Crysta: Route, Stops & Travel Tips",
+      "targetServicePage": "/car-rental-in-ujjain"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Festival Travel",
+      "primaryKeyword": "Kartik Mela and Mahashivratri Ujjain taxi booking",
+      "title": "Visiting Ujjain During Mahashivratri & Kartik Purnima: Crowd Zones, Parking & Cab Strategy",
+      "targetServicePage": "/taxi-service-in-ujjain"
+    },
+    {
+      "location": "Indore",
+      "category": "Indore Outstation",
+      "primaryKeyword": "Indore to Maheshwar Ahilya Fort taxi trip",
+      "title": "Indore to Maheshwar Day Trip by Taxi: Ahilya Fort, Narmada Ghat Sunset & Saree Weaving",
+      "targetServicePage": "/tours-and-travels-in-indore"
+    }
+  ]
+}
