@@ -3,27 +3,6 @@
   "queue": [
     {
       "location": "Ujjain",
-      "category": "Station & Transit",
-      "primaryKeyword": "Nanakheda Bus Stand Ujjain taxi service",
-      "title": "Nanakheda Bus Stand & Freeganj to Mahakal Temple Cab Guide: 24/7 Local Pickup Tips",
-      "targetServicePage": "/taxi-service-in-ujjain"
-    },
-    {
-      "location": "Ujjain",
-      "category": "Pilgrimage Travel",
-      "primaryKeyword": "Ujjain Bhartrihari Caves and Gadkalika taxi tour",
-      "title": "Bhartrihari Caves, Gadkalika & Siddhawat Ujjain: Hidden Heritage Loop by Private Cab",
-      "targetServicePage": "/ujjain-local-sightseeing"
-    },
-    {
-      "location": "Indore",
-      "category": "Indore Sightseeing",
-      "primaryKeyword": "Indore 1 day local sightseeing taxi itinerary",
-      "title": "Complete 1-Day Indore Sightseeing Cab Itinerary: Rajwada, Lal Bagh, Khajrana Ganesh & 56 Dukan",
-      "targetServicePage": "/taxi-service-in-indore"
-    },
-    {
-      "location": "Ujjain",
       "category": "Outstation",
       "primaryKeyword": "Ujjain to Dewas Tekri Mata Mandir taxi",
       "title": "Ujjain to Dewas Chamunda Tekri Mata Mandir Taxi Guide: Ropeway Timings, Route & Half-Day Cab",
@@ -105,6 +84,27 @@
       "primaryKeyword": "Indore to Maheshwar Ahilya Fort taxi trip",
       "title": "Indore to Maheshwar Day Trip by Taxi: Ahilya Fort, Narmada Ghat Sunset & Saree Weaving",
       "targetServicePage": "/tours-and-travels-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Temple Guides",
+      "primaryKeyword": "Chintaman Ganesh Sandipani Ashram Iskcon Ujjain taxi",
+      "title": "Chintaman Ganesh, Sandipani Ashram & ISKCON Temple Ujjain: Peaceful Family Cab Route",
+      "targetServicePage": "/ujjain-local-sightseeing"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Pilgrimage Circuit",
+      "primaryKeyword": "Ujjain Omkareshwar Maheshwar 2 day taxi package",
+      "title": "Ujjain, Omkareshwar & Maheshwar 2-Day Family Temple Circuit by Private AC Cab",
+      "targetServicePage": "/ujjain-to-omkareshwar-taxi"
+    },
+    {
+      "location": "Indore",
+      "category": "Airport & Intercity",
+      "primaryKeyword": "Indore to Ujjain one way vs round trip taxi",
+      "title": "Indore to Ujjain One-Way vs Round-Trip Taxi: How to Choose for Same-Day Mahakal Darshan",
+      "targetServicePage": "/indore-to-ujjain-taxi"
     }
   ]
 }

@@ -141,6 +141,15 @@ const BLOG_DATA = ${JSON.stringify(blogDataObj, null, 2)};
   console.log(`Synced js/blog-data.js (${articles.length} published articles).`);
 }
 
+function escAttr(str) {
+  return String(str || '')
+    .replace(/&amp;/g, '&')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 function syncBlogHubHtml(db) {
   const articles = Object.values(db.articles)
     .filter(a => a.status === 'published')
@@ -167,11 +176,88 @@ function syncBlogHubHtml(db) {
     '<title>Ujjain &amp; Indore Travel Guides &amp; Taxi Tips - Ananya Express</title>'
   );
 
+  const schemaObj = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': 'https://www.ananyaexpress.in/blog#collection',
+        name: 'Ujjain & Indore Travel Guides & Taxi Tips - Ananya Express',
+        url: 'https://www.ananyaexpress.in/blog',
+        description: 'Expert Ujjain and Indore travel guides, Mahakal Darshan schedules, airport transfer tips, and outstation cab itineraries.',
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: articles.length,
+          itemListElement: articles.slice(0, 12).map((a, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            url: `https://www.ananyaexpress.in/blog/${a.slug}`,
+            name: a.title
+          }))
+        }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ananyaexpress.in/' },
+          { '@type': 'ListItem', position: 2, name: 'Travel Blog', item: 'https://www.ananyaexpress.in/blog' }
+        ]
+      }
+    ]
+  };
+  const schemaTag = `<script type="application/ld+json" id="blog-hub-schema">${JSON.stringify(schemaObj)}</script>`;
+  if (/<script type="application\/ld\+json" id="blog-hub-schema">[\s\S]*?<\/script>/i.test(html)) {
+    html = html.replace(/<script type="application\/ld\+json" id="blog-hub-schema">[\s\S]*?<\/script>/i, schemaTag);
+  } else {
+    html = html.replace('</head>', `  ${schemaTag}\n</head>`);
+  }
+
   // Update total count in filter & initial status
+  const totalPages = Math.max(1, Math.ceil(articles.length / 8));
   html = html.replace(/All \(\d+\)/g, `All (${articles.length})`);
   html = html.replace(
     /Showing 1 - \d+ of \d+ comprehensive guides/,
     `Showing 1 - ${Math.min(8, articles.length)} of ${articles.length} comprehensive guides`
+  );
+  html = html.replace(
+    /(<span id="total-pages-num"[^>]*>)\d+(<\/span>)/,
+    `$1${totalPages}$2`
+  );
+
+  // Sync static fallback cards (newest 8) for crawlers without JS
+  const staticCards = articles.slice(0, 8).map(post => `      <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
+        <div>
+          <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+            <img src="${escAttr(post.image || 'images/mahakal_lok.jpg')}" alt="${escAttr(post.imageAlt || post.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
+              ${escAttr(post.category)}
+            </span>
+          </div>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> ${escAttr(post.displayDate)}</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> ${escAttr(post.readingTime)}</span>
+            </div>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/${escAttr(post.slug)}">${escAttr(post.title)}</a>
+            </h3>
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              ${escAttr(post.excerpt)}
+            </p>
+          </div>
+        </div>
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By ${escAttr(post.author)}</span>
+          <a href="/blog/${escAttr(post.slug)}" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+            <span>Read Guide</span>
+            <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
+          </a>
+        </div>
+      </article>`).join('\n');
+
+  html = html.replace(
+    /(<div id="articles-grid"[^>]*>)[\s\S]*?(<\/div>\s*\n\s*<!-- Pagination Controls -->)/,
+    `$1\n${staticCards}\n    $2`
   );
 
   // Ensure Indore filter button exists
@@ -199,7 +285,7 @@ function syncBlogHubHtml(db) {
   }
 
   fs.writeFileSync(blogHtmlPath, html, 'utf8');
-  console.log('Updated blog.html with clean /blog/<slug> links, canonical, and counts.');
+  console.log('Updated blog.html with clean /blog/<slug> links, CollectionPage schema, static grid sync, and counts.');
 }
 
 function regenerateAllBlogHtml(db) {

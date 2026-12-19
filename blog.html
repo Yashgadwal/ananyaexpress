@@ -52,6 +52,7 @@
   
   <link rel="stylesheet" href="css/style.css">
   <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="application/ld+json" id="blog-hub-schema">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://www.ananyaexpress.in/blog#collection","name":"Ujjain & Indore Travel Guides & Taxi Tips - Ananya Express","url":"https://www.ananyaexpress.in/blog","description":"Expert Ujjain and Indore travel guides, Mahakal Darshan schedules, airport transfer tips, and outstation cab itineraries.","mainEntity":{"@type":"ItemList","numberOfItems":29,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.ananyaexpress.in/blog/nanakheda-bus-stand-freeganj-to-mahakal-temple-cab-guide","name":"Nanakheda Bus Stand & Freeganj to Mahakal Temple Cab Guide: 24/7 Local Pickup Tips"},{"@type":"ListItem","position":2,"url":"https://www.ananyaexpress.in/blog/bhartrihari-caves-gadkalika-siddhawat-ujjain-cab-tour","name":"Bhartrihari Caves, Gadkalika & Siddhawat Ujjain: Hidden Heritage Loop by Private Cab"},{"@type":"ListItem","position":3,"url":"https://www.ananyaexpress.in/blog/complete-1-day-indore-sightseeing-cab-itinerary","name":"Complete 1-Day Indore Sightseeing Cab Itinerary: Rajwada, Lal Bagh, Khajrana Ganesh & 56 Dukan"},{"@type":"ListItem","position":4,"url":"https://www.ananyaexpress.in/blog/mahakal-lok-corridor-night-visit-timings-cab-guide","name":"Shri Mahakal Lok Corridor Night Visit Guide: Timings, Light Show, Entry Gates & Cab Drop Points"},{"@type":"ListItem","position":5,"url":"https://www.ananyaexpress.in/blog/ujjain-temple-darshan-timings-dress-code-cab-guide","name":"Ujjain Temple Timings, Dress Code & Puja Schedule Guide: Mahakaleshwar, Kal Bhairav, Harsiddhi & Mangalnath"},{"@type":"ListItem","position":6,"url":"https://www.ananyaexpress.in/blog/indore-airport-idr-city-outstation-taxi-guide","name":"Indore Airport (IDR) Taxi Service Guide: City Transfers, Vijay Nagar, Super Corridor & Outstation Cabs"},{"@type":"ListItem","position":7,"url":"https://www.ananyaexpress.in/blog/simhastha-kumbh-mela-ujjain-preparation-taxi-guide","name":"Simhastha Kumbh Mela Ujjain: Sacred Snan Dates, Traffic Guidelines & Advance Taxi Pre-Booking"},{"@type":"ListItem","position":8,"url":"https://www.ananyaexpress.in/blog/ujjain-hotel-to-mahakal-temple-taxi-transfers","name":"Ujjain Hotel to Mahakal Temple Transfers: Best Areas to Stay & 24/7 Hotel Cab Service"},{"@type":"ListItem","position":9,"url":"https://www.ananyaexpress.in/blog/ram-ghat-aarti-shipra-river-boating-ujjain-taxi","name":"Ram Ghat Aarti Timings & Shipra River Boating: Evening Aarti, Pind Daan & Taxi Drop"},{"@type":"ListItem","position":10,"url":"https://www.ananyaexpress.in/blog/budget-vs-luxury-car-rental-ujjain-cab-comparison","name":"Car Rental in Ujjain Comparison: Dzire vs Ertiga vs Innova Crysta for Pilgrims & Families"},{"@type":"ListItem","position":11,"url":"https://www.ananyaexpress.in/blog/nagchandreshwar-mandir-darshan-ujjain-travel-guide","name":"Nagchandreshwar Mandir Ujjain Darshan: Nag Panchami Timings, VIP Protocol & Taxi Travel Tips"},{"@type":"ListItem","position":12,"url":"https://www.ananyaexpress.in/blog/ujjain-to-bhopal-sanchi-stupa-taxi-guide","name":"Ujjain to Bhopal & Sanchi Stupa Road Trip by Taxi: Distance, UNESCO Heritage & Day Tour"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ananyaexpress.in/"},{"@type":"ListItem","position":2,"name":"Travel Blog","item":"https://www.ananyaexpress.in/blog"}]}]}</script>
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 text-charcoal font-sans">
 
@@ -161,12 +162,12 @@
     <div class="mb-8 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-gray-200">
       <div>
         <h2 class="text-xl sm:text-2xl font-bold text-primary font-display">All Travel Guides &amp; Insights</h2>
-        <p id="pagination-status" class="text-xs text-gray-500 mt-0.5">Showing 1 - 8 of 26 comprehensive guides</p>
+        <p id="pagination-status" class="text-xs text-gray-500 mt-0.5">Showing 1 - 8 of 29 comprehensive guides</p>
       </div>
 
       <!-- Category Filter Pills -->
       <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold" id="category-filters">
-        <button onclick="filterCategory('All')" class="category-btn active px-3.5 py-1.5 rounded-full bg-primary text-white transition-all shadow-sm cursor-pointer" data-cat="All">All (26)</button>
+        <button onclick="filterCategory('All')" class="category-btn active px-3.5 py-1.5 rounded-full bg-primary text-white transition-all shadow-sm cursor-pointer" data-cat="All">All (29)</button>
         <button onclick="filterCategory('Airport Transfer')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Airport Transfer">Airport</button>
         <button onclick="filterCategory('Temple Guides')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Temple Guides">Temples</button>
         <button onclick="filterCategory('Outstation')" class="category-btn px-3.5 py-1.5 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-secondary hover:text-secondary transition-all cursor-pointer" data-cat="Outstation">Outstation</button>
@@ -178,256 +179,233 @@
 
     <!-- Articles Grid Container -->
     <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
-      <!-- Article Card: indore-airport-to-ujjain-taxi-booking-guide -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_airport_taxi.jpg" alt="Indore Airport to Ujjain Taxi: Distance, Route, Fare Quote & 24/7 Booking Guide (2026)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/blog_station_pickup.jpg" alt="Ananya Express AC cab ready for Nanakheda Bus Stand and Freeganj to Mahakal Temple pickup in Ujjain" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Airport Transfer
+              Station &amp; Transit
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 10, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 6 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 20, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 7 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/indore-airport-to-ujjain-taxi-booking-guide">Indore Airport to Ujjain Taxi: Distance, Route, Fare Quote & 24/7 Booking Guide (2026)</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/nanakheda-bus-stand-freeganj-to-mahakal-temple-cab-guide">Nanakheda Bus Stand &amp; Freeganj to Mahakal Temple Cab Guide: 24/7 Local Pickup Tips</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Arriving at Devi Ahilyabai Holkar Airport (IDR) and heading to Mahakal Ujjain? Read our complete 2026 travel guide covering the 55 km route, travel time, luggage tips, 24/7 pickup, and customized AC cab options.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Travelling via Nanakheda Bus Stand or staying in Freeganj, Ujjain? Learn exact distances, late-night cab pickup tips, traffic routes &amp; Mahakal drop points.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Airport Desk</span>
-          <a href="/blog/indore-airport-to-ujjain-taxi-booking-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Ujjain Travel Desk</span>
+          <a href="/blog/nanakheda-bus-stand-freeganj-to-mahakal-temple-cab-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: ujjain-railway-station-to-mahakal-cab-service -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_station_pickup.jpg" alt="Ujjain Railway Station to Mahakaleshwar Temple: Early Morning 3 AM Pickup & Cab Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/blog_sightseeing_tour.jpg" alt="Sacred north Ujjain temple and heritage cab tour covering Gadkalika, Bhartrihari Caves and Siddhawat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Station Pickup
+              Pilgrimage Travel
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 14, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 5 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 20, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/ujjain-railway-station-to-mahakal-cab-service">Ujjain Railway Station to Mahakaleshwar Temple: Early Morning 3 AM Pickup & Cab Guide</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/bhartrihari-caves-gadkalika-siddhawat-ujjain-cab-tour">Bhartrihari Caves, Gadkalika &amp; Siddhawat Ujjain: Hidden Heritage Loop by Private Cab</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Arriving at Ujjain Junction for 4:00 AM Bhasma Aarti? Discover how pre-booking a verified 24/7 taxi avoids midnight rush, ensures safe hotel check-in, and guarantees on-time temple reporting.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Explore Ujjain's serene northern Shipra bank circuit—Gadkalika Mata Temple, Bhartrihari Caves &amp; sacred Siddhawat banyan tree. Timings, distances &amp; cab loop tips.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Travel Desk</span>
-          <a href="/blog/ujjain-railway-station-to-mahakal-cab-service" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Tour Desk</span>
+          <a href="/blog/bhartrihari-caves-gadkalika-siddhawat-ujjain-cab-tour" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: ujjain-local-sightseeing-full-day-taxi-itinerary -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_sightseeing_tour.jpg" alt="Complete 1-Day Ujjain Sightseeing Taxi Tour: Mahakal Lok, Kal Bhairav & 7 Sacred Temples" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/sedan_front.jpg" alt="Clean AC sedan cab from Ananya Express for 1-day Indore city sightseeing tour" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              City Sightseeing
+              Indore Sightseeing
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 18, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 7 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 20, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/ujjain-local-sightseeing-full-day-taxi-itinerary">Complete 1-Day Ujjain Sightseeing Taxi Tour: Mahakal Lok, Kal Bhairav & 7 Sacred Temples</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/complete-1-day-indore-sightseeing-cab-itinerary">Complete 1-Day Indore Sightseeing Cab Itinerary: Rajwada, Lal Bagh, Khajrana Ganesh &amp; 56 Dukan</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Experience the ultimate 8-hour Ujjain temple circuit. Cover Shri Mahakaleshwar, Harsiddhi Shaktipeeth, Kal Bhairav, Ram Ghat, Mangalnath, Sandipani Ashram, and the glowing Mahakal Lok corridor.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Plan a smart 1-day Indore city tour by private AC cab. Covers Khajrana Ganesh, Rajwada, Lal Bagh Palace, Kanch Mandir, 56 Dukan &amp; Sarafa Bazaar with Monday closure alerts.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Tour Team</span>
-          <a href="/blog/ujjain-local-sightseeing-full-day-taxi-itinerary" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Indore Travel Desk</span>
+          <a href="/blog/complete-1-day-indore-sightseeing-cab-itinerary" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: ujjain-to-omkareshwar-same-day-return-taxi-guide -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_omkareshwar_road_trip.jpg" alt="Ujjain to Omkareshwar Same-Day Return Taxi: Route, Narmada Boating & Darshan Timings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/mahakal_lok.jpg" alt="Illuminated Shri Mahakal Lok Corridor Ujjain at Dusk" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Jyotirlinga Circuit
+              Temple Guides
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 22, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 6 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 17, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/ujjain-to-omkareshwar-same-day-return-taxi-guide">Ujjain to Omkareshwar Same-Day Return Taxi: Route, Narmada Boating & Darshan Timings</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/mahakal-lok-corridor-night-visit-timings-cab-guide">Shri Mahakal Lok Corridor Night Visit Guide: Timings, Light Show, Entry Gates &amp; Cab Drop Points</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Plan a seamless 1-day road trip to both MP Jyotirlingas. Detailed guidance on the 140 km route, Narmada river boat crossings, Mamleshwar temple, highway stopovers, and comfortable round-trip cabs.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Plan your evening visit to Shri Mahakal Lok Corridor in Ujjain. Learn opening hours, best night lighting time, Nandi Dwar entry, parking zones &amp; cab drop tips.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Outstation Desk</span>
-          <a href="/blog/ujjain-to-omkareshwar-same-day-return-taxi-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Ujjain Travel Desk</span>
+          <a href="/blog/mahakal-lok-corridor-night-visit-timings-cab-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: indore-ujjain-omkareshwar-3-days-tour-itinerary -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_3days_mp_tour.jpg" alt="Indore - Ujjain - Omkareshwar 3 Days 2 Nights Tour Itinerary by Private Cab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/temple_darshan.jpg" alt="Sacred Temples of Ujjain Pilgrimage Darshan Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Tour Package
+              Temple Guides
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 26, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 8 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 17, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/indore-ujjain-omkareshwar-3-days-tour-itinerary">Indore - Ujjain - Omkareshwar 3 Days 2 Nights Tour Itinerary by Private Cab</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/ujjain-temple-darshan-timings-dress-code-cab-guide">Ujjain Temple Timings, Dress Code &amp; Puja Schedule Guide: Mahakaleshwar, Kal Bhairav, Harsiddhi &amp; Mangalnath</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              The complete 3-day spiritual and culinary road trip across Madhya Pradesh. Day-by-day plan covering Indore food street, 4 AM Bhasma Aarti, local temples, and sacred Omkareshwar Jyotirlinga.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Check Ujjain temple darshan timings, Bhasma Aarti &amp; Shayan Aarti schedules, mandatory dress codes, and the smartest cab route across Mahakaleshwar, Harsiddhi &amp; Kal Bhairav.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Holiday Desk</span>
-          <a href="/blog/indore-ujjain-omkareshwar-3-days-tour-itinerary" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Pilgrimage Desk</span>
+          <a href="/blog/ujjain-temple-darshan-timings-dress-code-cab-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: ujjain-to-maheshwar-mandu-heritage-road-trip-cab -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_maheshwar_mandu_heritage.jpg" alt="Ujjain to Maheshwar & Mandu Heritage Day Trip by Taxi: Ahilya Fort & Palaces Guide" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/blog_airport_taxi.jpg" alt="Indore Devi Ahilyabai Holkar Airport Taxi Service by Ananya Express" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Heritage Road Trips
+              Indore Travel
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> January 30, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 7 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> December 17, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/ujjain-to-maheshwar-mandu-heritage-road-trip-cab">Ujjain to Maheshwar & Mandu Heritage Day Trip by Taxi: Ahilya Fort & Palaces Guide</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/indore-airport-idr-city-outstation-taxi-guide">Indore Airport (IDR) Taxi Service Guide: City Transfers, Vijay Nagar, Super Corridor &amp; Outstation Cabs</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Explore the architectural wonders of Nimar and Malwa. Visit historic Ahilya Fort, Narmada ghats, Maheshwari handlooms, Jahaz Mahal, and Rani Roopmati Pavilion with private AC outstation cab.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Complete 2026 taxi guide for Devi Ahilyabai Holkar Airport (IDR) Indore. Distance &amp; travel time to Vijay Nagar, Rajwada, Pithampur, Ujjain, Omkareshwar &amp; Maheshwar.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Heritage Desk</span>
-          <a href="/blog/ujjain-to-maheshwar-mandu-heritage-road-trip-cab" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Indore &amp; Airport Desk</span>
+          <a href="/blog/indore-airport-idr-city-outstation-taxi-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: hire-tempo-traveller-in-ujjain-family-group-tour -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_tempo_traveller_ujjain.jpg" alt="Luxury Tempo Traveller Rental in Ujjain: 12 & 17 Seater Pushback Vans for Group Pilgrimage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/blog_simhastha_kumbh.jpg" alt="Simhastha Kumbh Mela Ujjain: Sacred Snan Dates, Traffic Guidelines &amp; Advance Taxi Pre-Booking" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Group Travel
+              Mega Festivals
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> February 2, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 6 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> February 24, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 8 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/hire-tempo-traveller-in-ujjain-family-group-tour">Luxury Tempo Traveller Rental in Ujjain: 12 & 17 Seater Pushback Vans for Group Pilgrimage</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/simhastha-kumbh-mela-ujjain-preparation-taxi-guide">Simhastha Kumbh Mela Ujjain: Sacred Snan Dates, Traffic Guidelines &amp; Advance Taxi Pre-Booking</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              Planning a family pilgrimage or group tour to Mahakal? Why hiring a 12 to 17-seater luxury Force Traveller or Force Urbania is the most comfortable and cost-effective choice for large groups.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Everything you need to know about the holy Simhastha Kumbh Mahaparva in Ujjain. Astrological significance, Shahi Snan dates, traffic cordons, satellite parking hubs, and advance private cab reservations.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Fleet Management</span>
-          <a href="/blog/hire-tempo-traveller-in-ujjain-family-group-tour" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Special Operations</span>
+          <a href="/blog/simhastha-kumbh-mela-ujjain-preparation-taxi-guide" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
         </div>
       </article>
-
-      <!-- Article Card: mahakal-darshan-guide-for-senior-citizens-taxi -->
       <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-150 flex flex-col justify-between group">
         <div>
           <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
-            <img src="images/blog_senior_citizen_darshan.jpg" alt="Mahakal Darshan Guide for Senior Citizens: Nearest Cab Entry Gates, Wheelchairs & Special Care" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <img src="images/blog_hotel_cab_transfers.jpg" alt="Ujjain Hotel to Mahakal Temple Transfers: Best Areas to Stay &amp; 24/7 Hotel Cab Service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span class="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm shadow-sm">
-              Family & Senior Care
+              Hotel &amp; Local Cab
             </span>
           </div>
-          <div class="p-6 space-y-3">
-            <div class="flex items-center justify-between text-xs text-gray-400">
-              <span class="flex items-center"><i data-lucide="calendar" class="h-3.5 w-3.5 mr-1 text-accent"></i> February 6, 2026</span>
-              <span class="flex items-center"><i data-lucide="clock" class="h-3.5 w-3.5 mr-1 text-secondary"></i> 7 min read</span>
+          <div class="p-5 space-y-2.5">
+            <div class="flex items-center justify-between text-[11px] text-gray-400">
+              <span class="flex items-center"><i data-lucide="calendar" class="h-3 w-3 mr-1 text-accent"></i> February 21, 2026</span>
+              <span class="flex items-center"><i data-lucide="clock" class="h-3 w-3 mr-1 text-secondary"></i> 6 min read</span>
             </div>
-            <h3 class="text-lg font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
-              <a href="/blog/mahakal-darshan-guide-for-senior-citizens-taxi">Mahakal Darshan Guide for Senior Citizens: Nearest Cab Entry Gates, Wheelchairs & Special Care</a>
+            <h3 class="text-base font-bold text-primary font-display leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              <a href="/blog/ujjain-hotel-to-mahakal-temple-taxi-transfers">Ujjain Hotel to Mahakal Temple Transfers: Best Areas to Stay &amp; 24/7 Hotel Cab Service</a>
             </h3>
-            <p class="text-xs sm:text-sm text-gray-600 line-clamp-3 leading-relaxed">
-              A compassionate step-by-step guide for elderly parents visiting Mahakaleshwar. Nearest taxi drop points, battery car shuttles in Mahakal Lok, ramp access, VIP protocols, and compassionate driver support.
+            <p class="text-xs text-gray-600 line-clamp-3 leading-relaxed">
+              Choosing where to stay in Ujjain? Guide to Freeganj, Nanakheda, and Indore Road hotel zones with 24/7 punctual hotel-to-temple taxi pickups for 3:00 AM Bhasma Aarti and daytime darshan.
             </p>
           </div>
         </div>
-
-        <div class="p-6 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
-          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Special Care Desk</span>
-          <a href="/blog/mahakal-darshan-guide-for-senior-citizens-taxi" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
+        <div class="p-5 pt-0 border-t border-gray-100 flex justify-between items-center text-xs text-gray-500 bg-gray-50/50">
+          <span class="font-medium text-gray-600 truncate mr-2">By Ananya Express Hospitality Desk</span>
+          <a href="/blog/ujjain-hotel-to-mahakal-temple-taxi-transfers" class="text-secondary font-bold hover:text-secondary-light flex items-center shrink-0 group-hover:translate-x-0.5 transition-transform">
             <span>Read Guide</span>
             <i data-lucide="chevron-right" class="h-3.5 w-3.5 ml-0.5"></i>
           </a>
@@ -438,7 +416,7 @@
     <!-- Pagination Controls -->
     <div class="mt-12 pt-8 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div id="pagination-info" class="text-xs font-medium text-gray-500">
-        Page <span id="current-page-num" class="font-bold text-primary">1</span> of <span id="total-pages-num" class="font-bold text-primary">3</span>
+        Page <span id="current-page-num" class="font-bold text-primary">1</span> of <span id="total-pages-num" class="font-bold text-primary">4</span>
       </div>
 
       <nav aria-label="Blog Pagination" class="inline-flex items-center -space-x-px rounded-xl shadow-sm bg-white border border-gray-200 p-1" id="pagination-controls">
