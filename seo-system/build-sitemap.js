@@ -90,25 +90,8 @@ function buildSitemap() {
     });
   }
 
-  // 3. Vehicle & package detail query URLs (live indexable product/package URLs)
-  for (let i = 1; i <= 5; i++) {
-    addUrl({
-      loc: `${DOMAIN}/vehicle-detail?id=veh-${i}`,
-      lastmod: '2026-12-17',
-      changefreq: 'monthly',
-      priority: '0.7'
-    });
-  }
-  for (let i = 1; i <= 3; i++) {
-    addUrl({
-      loc: `${DOMAIN}/package-detail?id=pkg-${i}`,
-      lastmod: '2026-12-17',
-      changefreq: 'weekly',
-      priority: '0.8'
-    });
-  }
-
-  // 4. Static Blog Articles (/blog/<slug>)
+  // 3. Static Blog Articles (/blog/<slug>)
+  // Note: vehicle-detail and package-detail canonicalize to /fleet and /packages, so they are excluded from sitemap.xml.
   const blogDir = path.join(ROOT, 'blog');
   if (fs.existsSync(blogDir)) {
     const blogFiles = fs.readdirSync(blogDir).filter(f => f.endsWith('.html')).sort();

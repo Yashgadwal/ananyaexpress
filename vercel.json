@@ -7,6 +7,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "ananyaexpress.in"
+        }
+      ],
+      "destination": "https://www.ananyaexpress.in/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

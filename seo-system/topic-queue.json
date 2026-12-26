@@ -4,27 +4,6 @@
     {
       "location": "Ujjain",
       "category": "Outstation",
-      "primaryKeyword": "Ujjain to Dewas Tekri Mata Mandir taxi",
-      "title": "Ujjain to Dewas Chamunda Tekri Mata Mandir Taxi Guide: Ropeway Timings, Route & Half-Day Cab",
-      "targetServicePage": "/tours-and-travels-in-ujjain"
-    },
-    {
-      "location": "Ujjain",
-      "category": "Puja & Rituals",
-      "primaryKeyword": "Kalsarp Dosh Puja Ujjain Ram Ghat taxi guide",
-      "title": "Kalsarp Dosh & Pitra Dosh Puja in Ujjain: Best Ghats, Timings & Morning Cab Logistics",
-      "targetServicePage": "/ujjain-local-sightseeing"
-    },
-    {
-      "location": "Indore",
-      "category": "Indore Outstation",
-      "primaryKeyword": "Indore to Omkareshwar same day taxi",
-      "title": "Indore to Omkareshwar Same-Day Taxi Guide: Simrol Ghat Route, Darshan & Narmada Boating",
-      "targetServicePage": "/tours-and-travels-in-indore"
-    },
-    {
-      "location": "Ujjain",
-      "category": "Outstation",
       "primaryKeyword": "Ujjain to Pitra Parvat and Gommatgiri taxi",
       "title": "Ujjain to Pitra Parvat & Gommatgiri Half-Day Road Trip: Scenic Hill Temples Near Indore",
       "targetServicePage": "/ujjain-to-indore-taxi"
@@ -105,6 +84,27 @@
       "primaryKeyword": "Indore to Ujjain one way vs round trip taxi",
       "title": "Indore to Ujjain One-Way vs Round-Trip Taxi: How to Choose for Same-Day Mahakal Darshan",
       "targetServicePage": "/indore-to-ujjain-taxi"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Airport & Bhasma Aarti",
+      "primaryKeyword": "Indore Airport midnight arrival to Mahakal Bhasma Aarti cab",
+      "title": "Indore Airport Midnight Arrival to Mahakal Bhasma Aarti: 2 AM Cab & Check-In Logistics",
+      "targetServicePage": "/indore-to-ujjain-taxi"
+    },
+    {
+      "location": "Indore",
+      "category": "Indore Outstation",
+      "primaryKeyword": "Indore to Bhopal and Bhojpur temple taxi",
+      "title": "Indore to Bhopal & Bhojpur Shiv Temple One-Day Taxi Guide: Expressway Route & Cab Tips",
+      "targetServicePage": "/taxi-service-in-indore"
+    },
+    {
+      "location": "Ujjain",
+      "category": "Temple Guides",
+      "primaryKeyword": "Harsiddhi Mata Temple evening deepstambh aarti Ujjain cab",
+      "title": "Harsiddhi Mata Temple Evening Deepstambh Aarti & Rudra Sagar Walk: Ujjain Cab Guide",
+      "targetServicePage": "/ujjain-local-sightseeing"
     }
   ]
 }

@@ -53,3 +53,10 @@
    - 9 of 11 pages load `https://cdn.tailwindcss.com` JIT compiler in `<head>` (`css/tailwind.css` in repo is stale and missing newer utility classes like `aspect-video` and `line-clamp-2`).
    - Several image files in `images/` exceed 900 KB–1.2 MB.
    - **Recommendation:** Keep `cdn.tailwindcss.com` short-term to preserve layout integrity while adding `preconnect` hints, and schedule a proper Tailwind v4 CLI build + WebP/JPEG compression pass in future optimization.
+
+## 3. Follow-Up Live Audit & Fixes (2026-12-26)
+- **Backup Created:** Git branch `backup-pre-seo-2026-12-26`
+- **Apex Root Redirect Bug Fixed:** `https://ananyaexpress.in/` still returned HTTP 200 OK while subpaths returned 308 because `/:path*` did not intercept `/`. Added an explicit `"source": "/"` apex-to-`www` 308 redirect rule in `vercel.json`.
+- **Non-Canonical Sitemap URLs Removed:** `vehicle-detail?id=veh-1..5` (canonical `/fleet`) and `package-detail?id=pkg-1..3` (canonical `/packages`) were previously included in `sitemap.xml` via `build-sitemap.js`. Excluded them so `sitemap.xml` lists strictly canonical, indexable URLs.
+- **Redirecting `.html` Links in Location Pages Cleaned:** Updated `/vehicle-detail.html?id=...` references inside `location-template.js` to clean `/vehicle-detail?id=...` URLs.
+- **Remaining Pending External Access:** Google Search Console API, Google Analytics (GA4) measurement ID, and Google Business Profile API credentials are not configured in this environment.

@@ -61,8 +61,9 @@ module.exports = [
       { city: 'Ujjain', title: 'Taxi Service in Ujjain', slug: 'taxi-service-in-ujjain' }
     ],
     relatedBlogs: [
-      { tag: 'Airport Guide', title: 'Indore Airport to Ujjain Taxi & Route Guide', slug: 'indore-airport-to-ujjain-taxi-booking-guide' },
-      { tag: '3-Day Plan', title: 'Indore - Ujjain - Omkareshwar 3 Days Tour Itinerary', slug: 'indore-ujjain-omkareshwar-3-days-tour-itinerary' }
+      { tag: 'Airport Guide', title: 'Indore Airport (IDR) City & Outstation Taxi Guide', slug: 'indore-airport-idr-city-outstation-taxi-guide' },
+      { tag: 'City Tour', title: 'Complete 1-Day Indore Sightseeing Cab Itinerary', slug: 'complete-1-day-indore-sightseeing-cab-itinerary' },
+      { tag: 'Day Trip', title: 'Indore to Omkareshwar Same-Day Taxi Guide', slug: 'indore-to-omkareshwar-same-day-taxi-guide' }
     ]
   },
   {
@@ -128,6 +129,7 @@ module.exports = [
     ],
     relatedBlogs: [
       { tag: '3-Day Plan', title: 'Indore - Ujjain - Omkareshwar 3 Days Tour Itinerary', slug: 'indore-ujjain-omkareshwar-3-days-tour-itinerary' },
+      { tag: 'Jyotirlinga Day Trip', title: 'Indore to Omkareshwar Same-Day Taxi Guide', slug: 'indore-to-omkareshwar-same-day-taxi-guide' },
       { tag: 'Heritage', title: 'Ujjain to Maheshwar & Mandu Heritage Road Trip', slug: 'ujjain-to-maheshwar-mandu-heritage-road-trip-cab' }
     ]
   },

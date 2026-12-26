@@ -5,6 +5,9 @@
   "main": "server.js",
   "scripts": {
     "build": "echo 'Static assets ready'",
-    "start": "node server.js"
+    "start": "node server.js",
+    "seo:locations": "node seo-system/build-location-pages.js",
+    "seo:sitemap": "node seo-system/build-sitemap.js",
+    "seo:verify": "node seo-system/verify-live.js"
   }
 }

@@ -335,7 +335,7 @@ function publishBatch(newArticles, options = {}) {
       url: `https://www.ananyaexpress.in/blog/${art.slug}`,
       relativeUrl: `/blog/${art.slug}`,
       publicationDate: isoDate,
-      displayDate: art.date || 'December 17, 2026',
+      displayDate: art.date || new Date(isoDate + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }),
       category: art.category,
       author: art.author || 'Ananya Express Editorial',
       readingTime: art.readingTime || `${Math.max(5, Math.round(check.words / 180))} min read`,

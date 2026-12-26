@@ -11,13 +11,14 @@ function escapeHtml(str) {
 }
 
 function toIsoDate(dateStr) {
-  if (!dateStr) return '2026-12-17';
+  const todayIso = new Date().toISOString().split('T')[0];
+  if (!dateStr) return todayIso;
   if (/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return dateStr;
   const parsed = new Date(dateStr);
   if (!isNaN(parsed.getTime())) {
     return parsed.toISOString().split('T')[0];
   }
-  return '2026-12-17';
+  return todayIso;
 }
 
 function renderBlogArticleHtml(article, relatedArticles = []) {
