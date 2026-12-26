@@ -38,12 +38,23 @@ function renderBlogArticleHtml(article, relatedArticles = []) {
         { href: '/car-rental-in-indore', label: 'Car Rental in Indore' },
         { href: '/tours-and-travels-in-indore', label: 'Tours & Travels in Indore' }
       ]
+    : targetLocation === 'Ujjain & Indore'
+    ? [
+        { href: '/taxi-service-in-ujjain', label: 'Taxi Service in Ujjain' },
+        { href: '/taxi-service-in-indore', label: 'Taxi Service in Indore' },
+        { href: '/indore-to-ujjain-taxi', label: 'Indore to Ujjain Taxi' },
+        { href: '/ujjain-to-indore-taxi', label: 'Ujjain to Indore Taxi' }
+      ]
     : [
         { href: '/taxi-service-in-ujjain', label: 'Taxi Service in Ujjain' },
         { href: '/ujjain-local-sightseeing', label: 'Ujjain Local Sightseeing' },
         { href: '/ujjain-to-indore-taxi', label: 'Ujjain to Indore Taxi' },
         { href: '/ujjain-to-omkareshwar-taxi', label: 'Ujjain to Omkareshwar Taxi' }
       ];
+
+  const modifiedIsoDate = toIsoDate(article.updatedAt || article.isoDate || article.date);
+  const plainWordCount = String(article.content || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+  const schemaKeywords = [article.primaryKeyword, ...(article.secondaryKeywords || [])].filter(Boolean);
 
   const schemaNodes = [
     {
@@ -53,7 +64,10 @@ function renderBlogArticleHtml(article, relatedArticles = []) {
       description: metaDesc,
       image: imgAbs,
       datePublished: isoDate,
-      dateModified: isoDate,
+      dateModified: modifiedIsoDate,
+      articleSection: article.category || 'Travel Guide',
+      wordCount: article.wordCount || plainWordCount,
+      ...(schemaKeywords.length > 0 ? { keywords: schemaKeywords.join(', ') } : {}),
       author: {
         '@type': 'Organization',
         name: article.author || 'Ananya Express Editorial'
@@ -266,7 +280,7 @@ function renderBlogArticleHtml(article, relatedArticles = []) {
       </div>
 
       <div class="rounded-2xl overflow-hidden shadow-md max-h-[460px] bg-slate-100 border border-gray-150 mb-6">
-        <img src="/${imgRel}" alt="${escapeHtml(article.imageAlt || article.title)}" class="w-full h-full object-cover" />
+        <img src="/${imgRel}" alt="${escapeHtml(article.imageAlt || article.title)}" decoding="async" class="w-full h-full object-cover" />
       </div>
 
       <div id="blog-content" class="text-charcoal text-sm sm:text-base leading-relaxed space-y-4 font-normal">
@@ -319,8 +333,18 @@ function renderBlogArticleHtml(article, relatedArticles = []) {
   </main>
 
   <!-- Footer -->
-  <footer class="bg-primary text-gray-300 pt-10 pb-24 md:pb-8 border-t-4 border-secondary text-center text-xs text-gray-400 px-4">
-    <p>&copy; 2026 Ananya Express. All rights reserved. • 24/7 Helpline: 8269743434 | 7898328181 • <a href="${GBP_URL}" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">View Ananya Express on Google Maps</a></p>
+  <footer class="bg-primary text-gray-300 pt-10 pb-24 md:pb-8 border-t-4 border-secondary text-xs text-gray-400 px-4">
+    <div class="max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+      <p>&copy; 2026 Ananya Express. All rights reserved. • 24/7 Helpline: 8269743434 | 7898328181 • <a href="${GBP_URL}" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">View Ananya Express on Google Maps</a></p>
+      <div class="flex flex-wrap justify-center gap-4 shrink-0">
+        <a href="/" class="hover:text-white">Home</a>
+        <a href="/taxi-service-in-ujjain" class="hover:text-white">Ujjain Taxi</a>
+        <a href="/taxi-service-in-indore" class="hover:text-white">Indore Taxi</a>
+        <a href="/fleet" class="hover:text-white">Fleet</a>
+        <a href="/packages" class="hover:text-white">Packages</a>
+        <a href="/sitemap" class="hover:text-white">Sitemap</a>
+      </div>
+    </div>
   </footer>
 
   <!-- Booking Modal -->

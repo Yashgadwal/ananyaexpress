@@ -101,7 +101,7 @@ function buildSitemap() {
       const slug = file.replace(/\.html$/, '');
       const art = db.articles && db.articles[slug];
       if (art && art.status === 'draft') continue;
-      const lastmod = (art && art.publicationDate) || getHtmlLastMod(fp);
+      const lastmod = (art && (art.updatedAt || art.publicationDate)) || getHtmlLastMod(fp);
       const imgRel = (art && art.image ? art.image.replace(/^\/+/, '') : 'images/mahakal_lok.jpg');
       addUrl({
         loc: `${DOMAIN}/blog/${slug}`,
